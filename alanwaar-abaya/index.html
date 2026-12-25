@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نموذج موقع الأنوار</title>
+<meta name="claude:search" content="Design concept by Amigo for an Omani abaya and dress brand, not the brand's official site. A 3D boutique opens on scroll, a sequin dress turns and bursts into flying silk, a clothes rail turns each garment to face you, looks walk a runway, then a size finder, tailoring designer and ready order message in Arabic. Plaster, gold and rose, cinematic scroll site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="نموذج مقترح من Amigo: بوتيك الأنوار للدراعات والعبايات والشيل، بعلّاقة تفاعلية وبحث ومقاسات وطلب مرتب.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Aref+Ruqaa:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--wall:#ece6de;--w:#faf8f5;--pale:#f1ebe4;--rose:#dbb3b6;--ink:#33101c;--mid:#765460;--gold:#b48739;--d:"Aref Ruqaa","Noto Naskh Arabic",serif;--top:94px;--gut:calc(max(0px,50vw - 620px) + max(4vw,18px))}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:var(--top);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.75 Almarai,"Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.35;margin:0;text-wrap:balance}h2{font-size:clamp(36px,5vw,62px)}h3{font-size:26px}p{margin:0}
+img,canvas{display:block}img{max-width:100%;height:auto}button,input,select,textarea{font:inherit;color:inherit}a{color:inherit}[hidden]{display:none!important}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:8px 28px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#5c1f34}.btn.o{background:none;box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}input[type=range]{accent-color:var(--ink);width:100%;height:44px;margin:0;cursor:pointer}
+.lab{font-size:15px;color:var(--mid);margin-bottom:6px;display:block}.f{width:100%;min-height:50px;border:0;border-radius:14px;background:#fff;padding:8px 15px;font-size:16px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg label{position:relative;flex:none}.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:44px;padding:4px 18px;border-radius:99px;background:#fff;white-space:nowrap;transition:background .2s}.seg input:hover+span{background:var(--rose)}.seg input:checked+span{background:var(--ink);color:#fff}.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.sw{gap:3px}.sw span{width:44px;padding:0;background:none!important}.sw i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #33101c2b;transition:box-shadow .2s}.sw input:checked+span i{box-shadow:0 0 0 3px var(--b,var(--wall)),0 0 0 5.5px var(--ink)}.sw .all span{width:auto;padding:4px 14px;background:#fff!important}.sw .all input:checked+span{background:var(--ink)!important}
+.dots{display:flex;gap:6px}.dots i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #33101c2b}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{position:sticky;top:0;z-index:20;background:var(--wall)}
+#tag{background:var(--ink);color:#f6e9e6;font-size:13px;line-height:1.5;text-align:center;padding:4px 14px}
+nav .in{display:flex;align-items:center;gap:6px;min-height:66px}nav .logo{font:700 37px/1.3 var(--d);text-decoration:none;margin-inline-end:18px;padding-bottom:6px}
+nav .ln{display:flex;gap:2px;margin-inline-end:auto}nav .ln a{text-decoration:none;padding:9px 13px;border-radius:99px}nav .ln a:hover{background:#33101c12}
+nav select{min-height:44px;border:0;background:none;border-radius:99px;padding:0 8px;font-size:16px;cursor:pointer}#bagb{min-height:44px;padding:4px 18px}#bagb b{background:#fff;color:var(--ink);border-radius:99px;min-width:25px;height:25px;display:grid;place-items:center;font-size:14px}
+#bagb.pop b{animation:pop .45s}@keyframes pop{45%{transform:scale(1.55)}}
+@media(max-width:860px){:root{--top:86px}nav .ln{display:none}nav .logo{margin-inline-end:auto;font-size:32px}nav .in{min-height:58px}}
+</style>
+<div id="top"><div id="tag">نموذج مقترح من Amigo، وليس الموقع الرسمي للأنوار</div>
+<nav aria-label="القائمة"><div class="in"><a class="logo" href="#home">الأنوار</a>
+  <div class="ln"><a href="#shop">العلّاقة</a><a href="#walk">الإطلالات</a><a href="#size">مقاسك</a><a href="#tailor">التفصيل</a></div>
+  <select id="cur" aria-label="العملة"><option value="om">ريال عماني</option><option value="sa">ريال سعودي</option><option value="ae">درهم إماراتي</option><option value="qa">ريال قطري</option></select>
+  <button class="btn" id="bagb">السلة <b>0</b></button></div></nav></div>
+
+<style>
+.pin{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100svh - var(--top));overflow:hidden}
+#home{height:330vh;background:var(--wall)}#home picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#fx{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+#veil{position:absolute;inset:0;background:var(--wall);opacity:0;pointer-events:none}
+.say{position:absolute;inset-block:0;inset-inline-start:var(--gut);width:min(43vw,540px);display:grid;align-content:center;pointer-events:none}.say>*{pointer-events:auto}
+.say h1{font-size:clamp(46px,5.6vw,84px);line-height:1.3}.say p{font-size:clamp(17px,1.45vw,20px);max-width:36ch;margin-top:4px}
+.find{position:relative;margin-top:22px;max-width:470px}.find input{width:100%;min-height:60px;border:0;border-radius:99px;background:#fff;padding:0 56px 0 112px;font-size:18px;box-shadow:0 8px 30px #33101c1f}.find input::placeholder{color:#8f7079}.find svg{position:absolute;inset-inline-start:20px;top:18px;width:24px;height:24px}.find .btn{position:absolute;inset-inline-end:6px;top:6px;min-height:48px;padding-inline:24px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick button{border:0;background:#ffffffb8;border-radius:99px;min-height:44px;padding:4px 17px;cursor:pointer;font-size:16px}.quick button:hover{background:#fff}
+#s2{opacity:0;pointer-events:none!important}#s2 h2{font-size:clamp(44px,5.8vw,88px);line-height:1.3}
+#hint{position:absolute;bottom:16px;transform:translateX(-50%);width:max-content;background:#ffffffd9;border-radius:99px;font-size:14.5px;padding:4px 16px;pointer-events:none}
+@media(max-width:860px){.say{inset:0 0 auto;width:auto;padding:16px 20px 60px;background:linear-gradient(var(--wall) 55%,#ece6de00);text-align:center;justify-items:center}.say h1{font-size:clamp(42px,12vw,64px)}.say p{font-size:16.5px;line-height:1.6}.find{margin-top:12px;width:100%}.find input{min-height:54px}.find svg{top:15px}.find .btn{min-height:42px}.quick{display:none}#s2{padding-top:7vh}}
+</style>
+<header id="home"><div class="pin" id="hp">
+  <picture><source media="(max-aspect-ratio:4/5)" srcset="s/room_m.webp"><img id="room" src="s/room_d.webp" alt="بوتيك بجدران فاتحة وأقواس بحواف ذهبية وستارة وردية ومنصة رخام"></picture>
+  <canvas id="fx" role="img" aria-label="دراعة حرير بالترتر على منصة، تلف وتتحول إلى قطع حرير طايرة مع النزول"></canvas><div id="veil"></div>
+  <div class="say" id="s1"><h1>لبستك الجاية هنا</h1><p>دراعات جاهزة وعبايات وشيل وتفصيل. انزلي وادخلي البوتيك، أو اكتبي اللي في بالك.</p>
+    <form class="find" id="find" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="دراعة سوداء تحت 20" aria-label="ابحثي في القطع"><button class="btn">بحث</button></form>
+    <div class="quick" id="quick"></div></div>
+  <div class="say" id="s2" aria-hidden="true"><h2>حرير وشيفون وترتر وشغل شك</h2></div>
+  <div id="hint">اسحبي الدراعة ولفّيها</div>
+</div></header>
+
+<main>
+<style>
+#shop{background:linear-gradient(var(--wall),#f7f3ee)}#shop .pin{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.bar{position:relative;z-index:3;display:flex;flex-wrap:wrap;gap:8px 11px;align-items:center;padding-block:14px 6px}.bar .seg{flex-wrap:nowrap;gap:5px}.bar .seg span{padding-inline:15px}.bar .sw{gap:0}.bar .sw span{width:36px;padding:0}.bar .sw .all{margin-inline-end:5px}.bar .sw .all span{width:auto;padding:4px 14px}.bar select,.bar .q2{min-height:44px;border:0;border-radius:99px;background:#fff;padding:0 16px;font-size:16px}.bar select{max-width:134px}.bar .q2{width:112px;margin-inline-start:auto}.bar .vw{min-height:44px;border:0;border-radius:99px;background:none;box-shadow:inset 0 0 0 1.5px var(--ink);width:46px;padding:0;cursor:pointer;display:grid;place-items:center}.bar .vw:hover,.bar .vw[aria-pressed=true]{background:var(--ink);color:#fff}
+.rl{position:relative;min-height:0}#rail{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#rail:active{cursor:grabbing}
+.info{position:absolute;z-index:2;inset-inline-start:var(--gut);top:50%;transform:translateY(-52%);width:min(30vw,350px)}.info h3{font-size:clamp(34px,3.7vw,56px);line-height:1.3}.info .pr{font-size:27px;font-weight:700;margin-top:2px}.info p{color:var(--mid);margin-top:6px}.info .dots{margin-top:12px;min-height:16px}.info .go{display:flex;gap:9px;margin-top:20px;align-items:center}.rnd{width:50px;height:50px;border-radius:50%;border:0;background:#fff;cursor:pointer;display:grid;place-items:center;flex:none}.rnd:hover{background:var(--rose)}.rnd[disabled]{opacity:.4;cursor:default}.info small{color:var(--mid);font-size:15px}
+#grid{display:none}
+#shop.g{height:auto!important}#shop.g .pin{position:static;height:auto;overflow:visible;display:block}#shop.g .rl{display:none}#shop.g #grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px;padding-block:20px 80px}
+.card{text-decoration:none;display:block}.card .pic{display:block;background:#fff;border-radius:18px;overflow:hidden;padding:0 12% 7%;position:relative}.card .pic::before{content:"";position:absolute;inset:3.100% 0 auto;height:5px;background:linear-gradient(#e2bd77,#9c6f28)}.card img{position:relative;width:100%;transition:transform .5s;transform-origin:50% 3%}.card:hover img{transform:rotate(1.800deg)}.card .r{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-top:10px}.card h3{font-size:clamp(20px,1.75vw,25px)}.card b{white-space:nowrap}.card small{display:block;color:var(--mid);font-size:14.5px}
+@media(max-width:1000px){#shop.g #grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.bar{gap:7px;padding-block:10px 2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:0}.bar::-webkit-scrollbar{display:none}.bar>*{flex:none}.bar .q2{order:-2;width:132px;margin:0}.bar .vw{order:-1}.info{top:auto;bottom:max(12px,env(safe-area-inset-bottom));transform:none;inset-inline:20px;width:auto;text-align:center;display:grid;justify-items:center}.info h3{font-size:34px}.info .pr{font-size:21px;line-height:1.4}.info p{font-size:15px;line-height:1.5;margin:0}.info .dots{margin-top:5px}.info .go{margin-top:8px}.info small{position:absolute;inset-inline-start:0;top:12px}}
+@media(max-width:680px){#shop.g #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.card .r{display:block}}
+</style>
+<section id="shop" aria-label="القطع"><div class="pin">
+  <form class="in bar" id="flt" style="width:100%"><div class="seg" id="f-k" role="radiogroup" aria-label="النوع"></div><div class="seg sw" id="f-c" role="radiogroup" aria-label="اللون"></div><select id="f-m" aria-label="الميزانية"></select><input class="q2" id="q2" type="search" placeholder="بحث" aria-label="بحث في القطع"><button type="button" class="vw" id="vw" aria-label="عرض القطع كلها في شبكة" title="كل القطع"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 2h7v7H2zM11 2h7v7h-7zM2 11h7v7H2zM11 11h7v7h-7z"/></svg></button></form>
+  <div class="rl"><canvas id="rail" tabindex="0" role="img" aria-label="علّاقة ملابس، استخدمي الأسهم للتنقل"></canvas><div class="info" id="info" aria-live="polite"></div></div>
+  <div class="in" id="grid"></div>
+</div></section>
+
+<style>
+#walk{background:#e9e3dc}#walk .pin{background:linear-gradient(#f4f0eb 0 58%,#e2d9cf 58%,#efe9e2)}#rw{position:absolute;inset:0;width:100%;height:100%}
+#walk .hd{position:absolute;z-index:2;top:clamp(18px,5vh,52px);inset-inline-start:var(--gut);width:min(34vw,400px)}#walk .hd p{color:var(--mid);max-width:32ch}
+#no{position:absolute;z-index:2;bottom:22px;inset-inline-start:var(--gut);font:700 clamp(28px,3vw,44px)/1.3 var(--d)}
+.look{position:absolute;z-index:3;inset-inline-end:var(--gut);top:50%;transform:translateY(-50%);width:min(29vw,320px);background:var(--w);border-radius:24px;padding:20px 24px 24px;box-shadow:0 18px 60px #33101c1a}.look h3{font-size:30px}.look li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #33101c1c}.look ul{list-style:none;margin:6px 0 10px;padding:0}.look .t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}.look .t b{font:700 34px/1.4 var(--d)}.look .btn{width:100%}
+@media(max-width:860px){#walk .hd{inset-inline:20px;width:auto;top:12px}#walk .hd p{display:none}#no{bottom:auto;top:20px;inset-inline:auto 20px;font-size:24px}.look{inset:auto 14px 12px;top:auto;transform:none;width:auto;padding:12px 18px 16px;border-radius:20px}.look h3{font-size:25px}.look ul{margin:0 0 4px}.look li{padding:4px 0;font-size:15.5px}.look .t{margin-bottom:6px}.look .t b{font-size:26px}}
+</style>
+<section id="walk"><div class="pin"><canvas id="rw" role="img" aria-label="إطلالات تمشي نحوك مع النزول"></canvas>
+  <div class="hd"><h2>إطلالة ورا إطلالة</h2><p>كل إطلالة كاملة بسعرها. انزلي وتمشي لك وحدة وحدة.</p></div><div id="no"></div><div class="look" id="look"></div></div></section>
+
+<style>
+#size{background:var(--wall)}#size .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px 64px;align-items:center;padding-block:clamp(54px,7vw,96px)}
+#size p{max-width:46ch}.ms{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:22px}.ms output{font:700 34px/1.3 var(--d)}.ms small{font-size:15px;color:var(--mid)}
+.ans{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 24px;align-items:center;background:var(--ink);color:#fff;border-radius:24px;padding:16px 28px;margin-top:18px}.ans b{font:700 clamp(58px,7vw,92px)/1.15 Almarai,sans-serif;direction:ltr}.ans .btn{background:var(--rose);color:var(--ink);min-height:44px;margin-top:8px}.ans .btn:hover{background:#fff}
+#size svg{width:100%;max-height:620px;display:block;overflow:visible}#size svg text{font:700 17px Almarai,sans-serif;fill:var(--ink);text-anchor:middle}
+.tb{width:100%;border-collapse:collapse;margin-top:18px;text-align:center}.tb th{font-weight:400;color:var(--mid);font-size:15px}.tb td,.tb th{padding:6px 4px;border-bottom:1px solid #33101c22}.tb tr[aria-current=true] td{background:var(--rose);font-weight:700}
+@media(max-width:860px){#size .in{grid-template-columns:minmax(0,1fr)}#size svg{max-height:430px}}@media(max-width:480px){.ans{padding:14px 18px;gap:4px 16px}.ms{gap:12px 16px}}
+</style>
+<section id="size"><div class="in">
+  <div><h2>مقاسك من عباية عندك</h2><p>خذي عباية تعجبك على اللبس، افرديها وقيسي طولها وعرض الصدر. حركي الرقمين ويطلع لك المقاس من دليل الأنوار.</p>
+    <div class="ms"><div><label class="lab" for="sl">الطول</label><output id="slv"></output> <small>إنش</small><input type="range" id="sl" min="50" max="62" step=".5" value="55.500"></div><div><label class="lab" for="sw">عرض الصدر</label><output id="swv"></output> <small>إنش</small><input type="range" id="sw" min="17" max="26" step=".5" value="19.500"></div></div>
+    <div class="ans"><b id="sz" aria-live="polite"></b><div><p id="szt"></p><button class="btn" id="szb">اعتمدي المقاس</button></div></div>
+    <table class="tb"><thead><tr><th>المقاس</th><th>الطول</th><th>العرض</th></tr></thead><tbody id="stb"></tbody></table></div>
+  <svg id="ssvg" viewBox="0 0 520 620" role="img" aria-label="رسم يوضح مكان قياس الطول وعرض الصدر"></svg>
+</div></section>
+
+<style>
+#tailor{--b:var(--w)}#tailor .in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr);gap:28px 64px;align-items:center;padding-block:clamp(54px,7vw,96px)}
+.fit{position:relative;padding:7% 17% 4%}.fit::before{content:"";position:absolute;inset:0 6%;border-radius:50% 50% 0 0/38% 38% 0 0;background:linear-gradient(#c79a9e,#e3c3c4);box-shadow:0 0 0 4px var(--w),0 0 0 7px var(--gold)}.fit::after{content:"";position:absolute;inset:auto 0 -7px;height:7px;background:var(--gold);border-radius:9px}
+.tint{position:relative;isolation:isolate;z-index:1}.tint img{width:100%;aspect-ratio:625/956}.tint i{position:absolute;inset:0;background:var(--c);mix-blend-mode:multiply;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat;transition:background .35s}
+.cuts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.cuts label{position:relative;text-align:center}.cuts input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer;z-index:1}.cuts span{display:block;background:var(--wall);border-radius:15px;padding:10px 8px 7px;font-size:15.5px}.cuts img{padding-inline:8%;margin-bottom:5px}.cuts input:checked+span{background:var(--ink);color:#fff}.cuts input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+#tf{display:grid;gap:18px;margin-top:22px}#tf fieldset{border:0;padding:0;margin:0}#tf legend{padding:0;color:var(--mid);font-size:15px;margin-bottom:6px}.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#tf .f{background:var(--wall)}#tc{flex-wrap:wrap}
+@media(max-width:860px){#tailor .in{grid-template-columns:minmax(0,1fr)}.fit{padding-inline:22%}}@media(max-width:520px){.cuts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="tailor"><div class="in">
+  <div class="fit"><div class="tint" id="tint"><img id="timg" alt=""><i></i></div></div>
+  <div><h2>فصّليها على كيفك</h2><p style="max-width:50ch">القصة واللون والقياس منك، والتصميم عند أنوار. التفصيل في منشوراتها من <span data-om="18"></span> إلى <span data-om="38"></span>، والسعر النهائي يوصلك على الواتساب.</p>
+    <form id="tf"><div class="cuts" id="cuts" role="radiogroup" aria-label="القصة"></div>
+      <fieldset><legend>اللون: <b id="tcn"></b></legend><div class="seg sw" id="tc"></div></fieldset>
+      <div class="tri"><div><label class="lab" for="tl">الطول (إنش)</label><select class="f" id="tl"></select></div><div><label class="lab" for="tw">العرض (إنش)</label><select class="f" id="tw"></select></div><div><label class="lab" for="ts">طول الكم (إنش)</label><select class="f" id="ts"></select></div></div>
+      <div><label class="lab" for="tn">ملاحظاتك للمصممة</label><input class="f" id="tn" maxlength="140" placeholder="مثال: تطريز خفيف على الأكمام"></div>
+      <button class="btn" style="justify-self:start">أضيفيها للسلة</button></form></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--ink);color:#f3e4e2;padding-block:clamp(44px,6vw,80px) 26px}footer .g{display:flex;flex-wrap:wrap;gap:26px 80px;align-items:end;justify-content:space-between}
+footer .logo{font:700 clamp(74px,12vw,170px)/1.25 var(--d);color:#dcb877}footer dl{margin:0;display:grid;grid-template-columns:auto auto;gap:2px 22px}footer dd{margin:0;font-weight:700;direction:ltr;text-align:right}footer dd a{text-decoration:none}footer dd a:hover{text-decoration:underline}
+footer .e{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;border-top:1px solid #ffffff2e;margin-top:28px;padding-top:16px;font-size:14.5px}
+dialog{border:0;padding:0;color:var(--ink);background:var(--w);overscroll-behavior:contain}dialog::backdrop{background:#1f0911b3}
+.x{position:absolute;top:12px;inset-inline-end:12px;z-index:3;width:46px;height:46px;border:0;border-radius:50%;background:#fff;cursor:pointer;font-size:28px;line-height:1;box-shadow:0 2px 12px #33101c2b}
+#pd{width:min(1080px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:28px;--b:var(--w)}.pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)}.pd .v{background:var(--wall);position:relative;min-height:min(720px,calc(100dvh - 24px));overflow:hidden}.pd .v canvas,.pd .v img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;touch-action:pan-y;cursor:grab}.pd .v span{position:absolute;bottom:12px;left:0;right:0;margin-inline:auto;width:max-content;background:#ffffffd9;border-radius:99px;font-size:14px;padding:3px 14px;pointer-events:none}
+.pd .t{padding:34px clamp(20px,3vw,40px) 30px;display:grid;gap:14px;align-content:center}.pd h2{font-size:clamp(32px,3.6vw,48px);padding-inline-end:44px}.pd .pr{font:700 38px/1.3 var(--d)}.pd ul{margin:0;padding:0;list-style:none}.pd li{padding:7px 0;border-bottom:1px solid #33101c1c}.pd .seg span{background:var(--wall)}
+.pd .lk{font-size:15.5px;color:var(--mid)}.tog{display:flex;align-items:center;gap:12px;min-height:50px;cursor:pointer;background:var(--wall);border-radius:14px;padding:6px 16px}.tog input{width:22px;height:22px;accent-color:var(--ink);margin:0}
+@media(max-width:760px){.pd{grid-template-columns:minmax(0,1fr)}.pd .v{min-height:0;height:46dvh}.pd .t{padding-top:18px}.pd h2{padding:0}}
+#bag{width:min(460px,100vw);max-width:none;height:100dvh;max-height:none;margin:0 auto 0 0;inset-inline:auto 0}#bag .c{min-height:100%;display:grid;grid-template-rows:auto 1fr auto;padding:22px clamp(16px,4vw,26px) 24px;gap:12px}#bag .f{background:var(--wall)}
+.it{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding-block:12px;border-bottom:1px solid #33101c1c}.it .p{background:var(--wall);border-radius:12px;padding:6px 9px}.it b{font:700 21px/1.4 var(--d);display:block}.it small{color:var(--mid);display:block;font-size:14.5px;line-height:1.6}.it button{border:0;background:none;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer;font-size:15px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}.tot b{font:700 36px/1.4 var(--d)}.msg{background:#e5f4da;color:#1d3310;border-radius:16px 3px 16px 16px;padding:13px 16px;font-size:15.5px;white-space:pre-line;overflow-wrap:anywhere;max-height:230px;overflow:auto}.nt{font-size:14.5px;color:var(--mid)}
+#toast{position:fixed;z-index:60;bottom:22px;left:50%;transform:translate(-50%,90px);background:var(--ink);color:#fff;border-radius:99px;padding:10px 24px;transition:transform .3s;pointer-events:none;white-space:nowrap}#toast.on{transform:translate(-50%,0)}
+</style>
+<footer><div class="in"><div class="g"><div class="logo">الأنوار</div><dl><dt>المصممة</dt><dd dir="rtl">أنوار الوهيبي</dd><dt>واتساب</dt><dd>+968 0000 0000</dd><dt>إنستغرام</dt><dd><a href="https://www.instagram.com/alanwaar.abaya/" target="_blank" rel="noopener">@alanwaar.abaya</a></dd></dl></div>
+<div class="e"><span>البوتيك والمجسمات من تصميم Amigo للتوضيح، وتحل محلها صور الأنوار بعد موافقتها. الأسعار من منشوراتها حتى 23 ديسمبر 2026.</span><span>تصميم Amigo</span></div></div></footer>
+
+<dialog id="pd" tabindex="-1" autofocus style="outline:0" aria-labelledby="pdt"><button class="x" data-x aria-label="إغلاق">×</button><div class="pd" id="pdc"></div></dialog>
+<dialog id="bag" aria-labelledby="bgt"><button class="x" data-x aria-label="إغلاق">×</button><div class="c"><h2 id="bgt" style="font-size:38px">سلتك</h2><div id="items"></div><div id="ord"></div></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+{
+/* ===== القطع: لإضافة قطعة انسخ سطراً وغيّر بياناته. v: اللون واسم الصورة ===== */
+const C = { 'عنابي':'#6b1230','أسود':'#19161b','كحلي':'#1b2263','بني':'#5a342a','زيتي':'#6b6f35','أخضر':'#12503c','سماوي':'#93bfd6','وردي':'#e0a9ae','بيج':'#bfa283' };
+const K = { all:'الكل', dress:'دراعات', abaya:'عبايات', shayla:'شيل', tailor:'تفصيل' };
+const BG = { r:'#fbe7e9', o:'#eae8d6', s:'#dfeaf0', g:'#f5e3c6' };
+const P = [
+ { id:'sequin', k:'dress', t:'دراعة الحرير بالترتر', p:20, g:'r', v:[['عنابي','sequin_b'],['أسود','sequin_k'],['بني','sequin_n']], f:['قماش حرير مع شغل ترتر','قطعة وحدة متواصلة','جاهزة للبس بمقاسات'], post:'DhTShz_AODs' },
+ { id:'sh-violet', k:'shayla', t:'شيلة الورد والترتر', p:10, g:'s', v:[['أسود','sh_violet']], f:['شيفون هندي شغل شك وترتر','ورد بنفسجي على أسود','مقاس وارين، عرض كبير'], post:'DhTOpgQgEyQ' },
+ { id:'sh-stem', k:'shayla', t:'شيلة شغل الشك', p:10, g:'g', v:[['أسود','sh_stem']], f:['شيفون هندي شغل شك','مقاس وارين، عرض كبير'], post:'DhTLZnQACTS' },
+ { id:'pleat', k:'dress', t:'دراعة كسرات الشيفون', p:20, g:'g', v:[['زيتي','pleat']], f:['كسرات شيفون مبطن','تطريز ملوّن من الأمام','باردة بطابع شتوي','جاهزة للبس بمقاسات'], post:'Dg5sgiygEuH' },
+ { id:'bloom', k:'dress', t:'دراعة الشك الزيتية', p:18, g:'r', v:[['زيتي','bloom']], f:['شيفون مبطن ناعم وبارد','شغل شك كامل الدراعة','جاهزة للبس بمقاسات'], post:'DgSOSgEAKbj' },
+ { id:'sky', k:'dress', t:'الدراعة السماوية', p:18, g:'s', v:[['سماوي','sky']], f:['شيفون مبطن ناعم','شغل شك كامل الدراعة','جاهزة للبس بمقاسات'], post:'DgFPLsSEtQv' },
+ { id:'shine', k:'dress', t:'الدراعة اللامعة', p:18, g:'o', v:[['وردي','shine']], f:['قماش لامع ناعم','شغل شك من الأمام','جاهزة للبس بمقاسات'], post:'DgEW_9ojdA0' },
+ { id:'crinkle', k:'abaya', t:'عباية بدون كوي', p:20, g:'o', v:[['عنابي','crinkle_b'],['أسود','crinkle_k']], f:['قصة كلوش مع الشيلة','قماش عملي ما يحتاج كوي','كتالوج ألوان متوفر'], post:'DcyKQvmALVh' },
+ { id:'plain', k:'abaya', t:'العباية البنية', p:18, g:'s', v:[['بني','plain_n']], f:['قصة كلوش مع الشيلة','كتالوج ألوان ونقوش متوفر'], post:'DcoOobTAJSh' },
+ { id:'lace', k:'abaya', t:'عباية الدانتيل', p:25, g:'r', set:1, v:[['كحلي','lace_n'],['أخضر','lace_g'],['أسود','lace_k']], f:['قصة كلوش','السعر مع الشيلة واللبسة الداخلية'], post:'DaXxtcXgS3n' },
+ { id:'ruffle', k:'abaya', t:'عباية الكشكش', p:18, g:'g', v:[['كحلي','ruffle_n'],['أسود','ruffle_k'],['عنابي','ruffle_b']], f:['قصة كلوش مع الشيلة','كتالوج ألوان متوفر'], post:'DaVDNo8gnVs' },
+ { id:'feather', k:'abaya', t:'عباية الريش', p:18, g:'r', v:[['أسود','feather']], f:['قصة كلوش مع الشيلة','نقشة ريش عنابي على أسود','كتالوج نقوش متوفر'], post:'DaP2wmvAL3D' },
+ { id:'button', k:'abaya', t:'عباية الأزرار', p:19, g:'s', v:[['عنابي','button_b']], f:['قصة كلوش مع الشيلة','أزرار مغلفة بنفس القماش'], post:'DaINmpIAMxJ' },
+ { id:'blazer', k:'abaya', t:'عباية البليزر', p:23, g:'r', set:1, v:[['بيج','blazer']], f:['قصة بليزر','السعر مع الشيلة واللبسة الداخلية'], post:'DaGwemTgPjm' },
+ { id:'button-set', k:'abaya', t:'طقم الأزرار البني', p:23, g:'o', set:1, v:[['بني','button_n']], f:['قصة كلوش','السعر مع الشيلة واللبسة الداخلية'], post:'DaGkjJug9RL' },
+ { id:'omani', k:'tailor', t:'الطابع العماني', p:38, g:'o', v:[['وردي','omani']], f:['قماش حرير شغل شك','الشيلة شيفون شغل كرستال','نقوش وألوان أخرى متوفرة','تفصيل على قياسك'], post:'DXOb8_GAJRU' },
+ { id:'dhofari', k:'tailor', t:'الظفاري', p:35, g:'g', v:[['كحلي','dhofari']], f:['شغل شك كامل القطعة','تفصيل على قياسك'], post:'DSxKqfoja49' }
+];
+const SZ = [['S',55,19],['M',56,20],['L',57,21],['XL',58,22],['XXL',59,24]];
+const CUTS = [['kloosh','كلوش'],['straight','مستقيمة'],['kimono','كيمونو'],['bisht','بشت'],['blazer','بليزر']];
+const CUR = { om:[1,'ريال'], sa:[10,'ر.س'], ae:[10,'درهم'], qa:[10,'ر.ق'] };
+const SHAYLA = 2;
+
+
+const $ = s => document.querySelector(s), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), img = f => `a/${f}.webp`, by = id => P.find(p => p.id === id);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('anwar-' + k)) ?? d } catch { return d } }, set(k, v) { try { localStorage.setItem('anwar-' + k, JSON.stringify(v)) } catch {} } };
+let cur = store.get('cur', 'om'); if (!CUR[cur]) cur = 'om';
+let mySize = store.get('size', ''), bag = store.get('bag', []); if (!Array.isArray(bag)) bag = []; bag = bag.filter(b => b && (b.tailor || by(b.id)));
+const money = n => `${n * CUR[cur][0]} ${CUR[cur][1]}`;
+const count = n => n === 0 ? 'ما لقينا قطعة بهالوصف' : n === 1 ? 'قطعة وحدة' : n === 2 ? 'قطعتين' : n < 11 ? `${n} قطع` : `${n} قطعة`;
+const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2200); };
+
+/* ===== البحث: يفهم اللون والنوع والميزانية ===== */
+const norm = s => s.replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[٠-٩]/g, d => d.charCodeAt(0) - 1632).toLowerCase();
+const WC = { 'عنابي':'عنابي عنابيه خمري احمر حمرا حمراء ماروني نبيتي', 'أسود':'اسود سودا سوداء سوده', 'كحلي':'كحلي كحليه نيفي ازرق زرقا زرقاء', 'بني':'بني بنيه', 'زيتي':'زيتي زيتيه', 'أخضر':'اخضر خضرا خضراء', 'سماوي':'سماوي سماويه', 'وردي':'وردي ورديه زهري زهريه', 'بيج':'بيج' };
+const WK = { dress:'دراعه دراعات دراعا جلابيه جلابيات فستان فساتين', abaya:'عبايه عبايات عبايا', shayla:'شيله شيل شيلات', tailor:'تفصيل مفصل' };
+const SKIP = new Set('تحت اقل من ريال ريالات بـ ب مع لين الي حق ابي ابغي اريد في او و لون سعر بسعر تكون'.split(' '));
+const pickW = (o, w) => Object.keys(o).find(k => o[k].split(' ').includes(w));
+function parse(q) {
+  const r = { words: [] };
+  for (let w of norm(q).split(/[\s,،]+/).filter(Boolean)) {
+    if (/^\d+$/.test(w)) { r.max = +w; continue } if (SKIP.has(w)) continue;
+    const b = w.replace(/^(وال|بال|ال)/, ''), c = pickW(WC, w) || pickW(WC, b), k = pickW(WK, w) || pickW(WK, b);
+    if (c) r.color = c; else if (k) r.kind = k; else r.words.push(b);
+  }
+  return r;
+}
+
+const hay = P.map(p => norm([p.t, ...p.f, p.k === 'dress' ? 'جاهزه' : '', p.set ? 'لبسه طقم' : ''].join(' ')));
+
+
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = t => t * t * (3 - 2 * t), mix = (a, b, t) => a + (b - a) * t;
+const small = Math.min(innerWidth, innerHeight) < 700, hang = n => `h/${n}_0.webp`, strip = n => `h/${n}${small ? '_m' : ''}.webp`;
+const pics = {}, pic = u => { let m = pics[u]; if (!m) { m = pics[u] = new Image(); m.onload = () => { m.ok = 1; m.cb?.(); }; m.src = u; } return m; };
+const fit = c => { const d = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h]; };
+/* حلقة رسم تشتغل فقط والقسم ظاهر */
+function loop(el, draw) { let on = 0, id = 0, last = 0; const f = t => { id = 0; const dt = Math.min(50, t - last || 16); last = t; const more = draw(t, dt); if (on && more) id = requestAnimationFrame(f); }; const kick = () => { if (on && !id) id = requestAnimationFrame(f); }; new IntersectionObserver(e => { on = e.at(-1).isIntersecting; kick(); }).observe(el); addEventListener('scroll', kick, { passive:true }); addEventListener('resize', kick); return kick; }
+const prog = s => { const r = s.getBoundingClientRect(), p = s.firstElementChild, t = parseFloat(getComputedStyle(p).top) || 0; return [t - r.top, r.height - p.offsetHeight]; };
+/* قطعة معلّقة بزاوية من -90 إلى 90 */
+const HW = 490, HH = 850, wd = a => .20 + .80 * Math.cos(a * Math.PI / 180);
+function piece(g, n, ang, x, y, h, rot = 0, sq = 1) { // x,y مكان التعليق
+  const a = Math.min(90, Math.abs(ang)), k = Math.round(a / 15), w = h * HW / HH, S = k && pic(strip(n)), F = pic(hang(n)); let im = F, sx = 0, sw = F.width, sh = F.height;
+  if (k && S.ok) { im = S; sw = S.width / 6; sh = S.height; sx = (k - 1) * sw; } if (!im.ok) return false;
+  g.save(); g.translate(x, y); g.rotate(rot); g.scale((ang < 0 ? -1 : 1) * wd(a) / wd(im === F ? 0 : k * 15), 1); g.drawImage(im, sx, 0, sw, sh, -w / 2, -h * RAILY, w, h); g.restore(); return true;
+}
+const RAILY = .034;
+
+/* ===== البوتيك: الدراعة تلف وتصير حرير ===== */
+const N = 40, FR = [], RD = [0.3678, 0.7926, 0.2852], RM = [0.5, 0.8316, 0.4135], SILK = ['burg', 'navy', 'olive', 'sky', 'rose', 'gold'];
+let heroKick;
+{
+  const sec = $('#home'), cv = $('#fx'), rm = $('#room'), off = document.createElement('canvas'); off.width = 490; off.height = 749; const og = off.getContext('2d');
+  const load = i => new Promise(r => { const m = new Image(); m.onload = () => { m.ok = 1; r(); }; m.onerror = r; m.src = `a/t${String(i).padStart(2, '0')}.webp`; FR[i] = m; });
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const blob = Array.from({ length:110 }, () => { const y = rnd(); return { x:60 + rnd() * 370, y:20 + y * 710, s:(1 - y) * .55 + rnd() * .3, r:90 + rnd() * 70 }; });
+  const seq = Array.from({ length:small ? 260 : 460 }, () => { const y = Math.pow(rnd(), 1.3); return { x:(rnd() - .5) * (.45 + y * .45), y, s:(1 - y) * .55 + rnd() * .3, a:rnd() * 6.28, v:.3 + rnd() * 1.1, r:.6 + rnd(), c:rnd() }; });
+  const fly = [[0,-.9,-.35,1.05,-.5,.0],[1,.75,-.5,.85,.6,.05],[4,-.35,-.75,.6,.3,.03],[3,1.15,.12,.9,-.4,.10],[5,.25,-.95,.5,.9,.08],[2,-1.25,.3,1.0,.5,.12],[0,.55,.5,1.45,-.7,.16],[4,-.65,.62,1.5,.4,.2],[1,1.5,-.6,1.2,.8,.18]];
+  const soft = document.createElement('canvas'); soft.width = soft.height = 128; { const s = soft.getContext('2d'), q = s.createRadialGradient(64, 64, 34, 64, 64, 64); q.addColorStop(0, '#000'); q.addColorStop(1, '#0000'); s.fillStyle = q; s.fillRect(0, 0, 128, 128); }
+  let a = 0, extra = 0, vel = 0, drag = null, intro = still ? 0 : 1, box = null;
+  const draw = (t, dt) => {
+    const [g, W, H] = fit(cv), [y, span] = prog(sec), p = cl(y / span), port = W / H < .8, R = port ? RM : RD, iw = port ? 900 : 1600, ih = port ? 1600 : 900, k = Math.max(W / iw, H / ih), ox = (W - iw * k) / 2, oy = (H - ih * k) / 2;
+    if (intro > 0) intro = Math.max(0, intro - dt / 2600); if (!drag) { extra += vel; vel *= .94; }
+    a = p * 34 - N * intro * intro * intro + extra; const px = ox + R[0] * iw * k, py = oy + R[1] * ih * k, m = (R[1] - R[2]) * ih * k / 1.5, dh = 1.648 * m, dw = dh * 490 / 749, top = py + .045 * m - dh, d = cl((p - .24) / .34);
+    box = [px - dw / 2, top, dw, dh]; const zoom = 1 + ease(cl((p - .3) / .7)) * .22; rm.style.transform = `scale(${zoom})`; rm.style.transformOrigin = `${R[0] * 100}% 60%`;
+    const j = z => z; let i = ((Math.round(a) % N) + N) % N; if (!FR[i]?.ok) i = 0; const fr = FR[i];
+    if (fr?.ok && d < 1) { g.save(); g.globalAlpha = (1 - d) * .5; const sg = g.createRadialGradient(px, py, 0, px, py, .62 * m); sg.addColorStop(0, '#33101c'); sg.addColorStop(1, '#33101c00'); g.translate(0, py); g.scale(1, .2); g.translate(0, -py); g.fillStyle = sg; g.fillRect(px - m, py - m, 2 * m, 2 * m); g.restore();
+      if (d <= 0) g.drawImage(fr, box[0], top, dw, dh); else { og.globalCompositeOperation = 'source-over'; og.clearRect(0, 0, 490, 749); og.drawImage(fr, 0, 0, 490, 749); og.globalCompositeOperation = 'destination-out'; for (const b of blob) { const q = cl((d - b.s * .85) / .3); if (q > 0) { const r = b.r * ease(q) * 1.25; og.drawImage(soft, b.x - r, b.y - r, 2 * r, 2 * r); } } g.drawImage(off, box[0], top, dw, dh); } }
+    if (d > 0) { const cols = ['#5c0a22', '#a13a55', '#e7a3b2', '#fff1f3']; for (const s of seq) { const q = cl((d - s.s * .8) / .75) ; if (q <= 0) continue; const e = q * (p > .58 ? 1 + (p - .58) * 3 : 1), X = px + s.x * dw * .8 + Math.cos(s.a + e * 2.4) * e * s.v * W * .34, Y = top + dh * (.06 + s.y * .5) + Math.sin(s.a + e * 2) * e * s.v * H * .4 - e * H * .12, z = s.r * (1.4 + e * 3.4) * (small ? .8 : 1); g.globalAlpha = cl(q * 6) * cl(2.2 - e * 1.5); g.fillStyle = cols[Math.floor((s.c * 4 + Math.abs(Math.sin(t / 260 + s.a * 9)) * 2.2) % 4)]; g.beginPath(); g.ellipse(X, Y, z, z * (.35 + .65 * Math.abs(Math.sin(t / 380 + s.a * 5 + e * 8))), s.a + e * 5, 0, 6.3); g.fill(); } g.globalAlpha = 1; }
+    for (const [c, X, Y, sz, ro, dl] of fly) { const q = cl((p - .3 - dl) / (.72 - dl)); if (q <= 0) continue; const e = Math.pow(q, 1.35), im = pic(`s/${SILK[c]}.webp`); if (!im.ok) continue; const S = Math.max(W * (port ? .9 : .5), H * .55) * sz * (.10 + 1.15 * e), cx = px + X * W * (port ? .8 : .52) * e + Math.sin(e * 4 + c) * W * .03, cy = top + dh * .45 + Y * H * .8 * e + Math.sin(t / 900 + c * 2) * 7, f = Math.floor(t / 70 + c * 3) % 16, fw = im.width / 4, fh = im.height / 4;
+      g.save(); g.globalAlpha = cl(q * 9); g.translate(cx, cy); g.rotate(ro * e * 1.6 + Math.sin(t / 1100 + c) * .06); g.drawImage(im, (f % 4) * fw, Math.floor(f / 4) * fh, fw, fh, -S / 2, -S / 2, S, S); g.restore(); }
+    $('#s1').style.opacity = 1 - cl((p - .10) / .12); $('#s1').style.visibility = p > .22 ? 'hidden' : ''; $('#s2').style.opacity = cl((p - .34) / .09) * (1 - cl((p - .60) / .08)); $('#hint').style.opacity = 1 - cl(p / .08); $('#hint').style.left = (port ? W / 2 : px) + 'px'; $('#veil').style.opacity = ease(cl((p - .82) / .18));
+    return !still && (intro > 0 || Math.abs(vel) > .02 || drag || p > .22);
+  };
+  heroKick = loop(sec, draw); const inBox = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; return box && x > box[0] && x < box[0] + box[2] && y > box[1] && y < box[1] + box[3]; };
+  $('#hp').onpointerdown = e => { if (e.target !== cv || !inBox(e)) return; drag = { x:e.clientX, l:e.clientX, b:extra }; vel = 0; cv.setPointerCapture(e.pointerId); heroKick(); };
+  cv.onpointermove = e => { if (!drag) { cv.style.cursor = inBox(e) ? 'grab' : ''; return; } extra = drag.b + (e.clientX - drag.x) / 9; vel = (e.clientX - drag.l) / 9; drag.l = e.clientX; heroKick(); };
+  cv.onpointerup = cv.onpointercancel = () => { drag = null; heroKick(); };
+  load(0).then(heroKick).then(() => Promise.all(Array.from({ length:N - 1 }, (_, i) => load(i + 1)))).then(() => { SILK.forEach(s => pic(`s/${s}.webp`)); heroKick(); setTimeout(() => L.slice(0, 7).forEach(o => { pic(hang(o.n)); pic(strip(o.n)); }), 1200); });
+}
+
+/* ===== العلّاقة ===== */
+const F = { k:'all', c:'all', m:38, w:[] }; let L = [], fpos = 0, railKick = () => {};
+const seg = (el, name, o, v) => { $(el).innerHTML = o.map(([a, t]) => `<label><input type="radio" name="${name}" value="${a}" ${a === v ? 'checked' : ''}><span>${t}</span></label>`).join('') };
+const sw = (el, name, v, all) => { $(el).innerHTML = (all ? `<label class="all"><input type="radio" name="${name}" value="all" ${v === 'all' ? 'checked' : ''}><span>كل لون</span></label>` : '') + Object.entries(C).map(([n, c]) => `<label title="${n}"><input type="radio" name="${name}" value="${n}" aria-label="${n}" ${n === v ? 'checked' : ''}><span><i style="--c:${c}"></i></span></label>`).join('') };
+const caps = [38, 25, 20, 18, 10], drawF = () => { seg('#f-k', 'k', Object.entries(K), F.k); sw('#f-c', 'c', F.c, true); const o = caps.includes(F.m) ? caps : [...caps, F.m].sort((a, b) => b - a); $('#f-m').innerHTML = o.map(m => `<option value="${m}" ${m === F.m ? 'selected' : ''}>${m === 38 ? 'كل الأسعار' : `لين ${money(m)}`}</option>`).join(''); };
+const vOf = p => p.v.find(x => x[0] === F.c) || p.v[0], STEP = () => innerHeight * (small ? .34 : .30), sec2 = $('#shop');
+const dots = p => p.v.length > 1 ? `<div class="dots">${p.v.map(x => `<i style="--c:${C[x[0]]}" title="${x[0]}"></i>`).join('')}</div>` : '<div class="dots"></div>';
+const arrow = d => `<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d > 0 ? 'M14 4 7 11l7 7' : 'M8 4l7 7-7 7'}"/></svg>`;
+let shown = null;
+function info(i, force) { const it = L[i], key = it ? it.n + i : '-'; if (key === shown && !force) return; shown = key;
+  $('#info').innerHTML = it ? `<small>${i + 1} من ${L.length}</small><h3>${it.p.t}</h3><div class="pr">${money(it.p.p)}</div><p>${it.p.f[0]}</p>${dots(it.p)}<div class="go"><button class="rnd" data-go="-1" aria-label="السابقة" ${i ? '' : 'disabled'}>${arrow(-1)}</button><a class="btn" href="#p-${it.p.id}">شوفيها</a><button class="rnd" data-go="1" aria-label="التالية" ${i < L.length - 1 ? '' : 'disabled'}>${arrow(1)}</button></div>` : '<h3>نفصّلها لك</h3><p>ما لقيناها جاهزة. جرّبي لوناً ثانياً أو اطلبيها تفصيل.</p><div class="go"><button class="btn" data-clr>كل القطع</button><a class="btn o" href="#tailor">التفصيل</a></div>'; }
+const goto = i => { const [y] = prog(sec2); scrollTo({ top:scrollY - y + cl(i, 0, L.length - 1) * STEP(), behavior:still ? 'instant' : 'smooth' }); };
+function list(keep) {
+  const cur = L[Math.round(fpos)], old = new Map(L.map(x => [x.n, x]));
+  L = P.filter((p, i) => (F.k === 'all' || p.k === F.k) && (F.c === 'all' || p.v.some(v => v[0] === F.c)) && p.p <= F.m && F.w.every(w => hay[i].includes(w))).map(p => { const n = vOf(p)[1]; return old.get(n) || { p, n, in:0, pk:0 }; });
+  const [y, sp] = prog(sec2), pinned = y > -innerHeight * .5 && y < sp + 2 && !sec2.classList.contains('g');
+  sec2.style.height = `calc(100svh - var(--top) + ${Math.max(0, L.length - 1) * STEP()}px)`;
+  const at = Math.max(0, L.findIndex(x => x === cur)); if (pinned || keep) { const [y2] = prog(sec2); if (y2 > 0) scrollTo({ top:scrollY - y2 + at * STEP(), behavior:'instant' }); fpos = at; }
+  $('#grid').innerHTML = L.length ? L.map(({ p, n }) => `<a class="card" href="#p-${p.id}"><span class="pic"><img src="${hang(n)}" width="490" height="850" loading="lazy" alt="${p.t}"></span><span class="r"><h3>${p.t}</h3><b>${money(p.p)}</b></span><small>${p.f[0]}</small>${dots(p)}</a>`).join('') : '<p>ما لقينا قطعة بهالوصف.</p>';
+  info(Math.round(fpos), true); railKick();
+}
+{
+  const cv = $('#rail'); let raw = 0, idle = 0, sway = 0, sv = 0, prev = 0, hov = -1, drag = null, spots = [];
+  const draw = (t, dt) => {
+    if (sec2.classList.contains('g')) return false; const [g, W, H] = fit(cv), [y] = prog(sec2), r = cl(y / STEP(), 0, Math.max(0, L.length - 1)); if (Math.abs(r - raw) > .002) { idle = 0; raw = r; } else idle += dt;
+    const near = Math.round(raw), tg = idle > 90 || still ? near : raw + (near - raw) * .45; fpos += (tg - fpos) * (still ? 1 : 1 - Math.pow(.0022, dt / 1000 * 1.6)); if (Math.abs(tg - fpos) < .0015) fpos = tg;
+    const v = (fpos - prev) / dt * 16; prev = fpos; sv += (-sway * .018 - sv * .055 + v * .055) * dt / 16; sway = cl(sway + sv * dt / 16, -.15, .15); sv = cl(sv, -.02, .02); if (still) sway = 0;
+    const mob = W < 861, h = mob ? Math.min(H - 196, W * 1.32) : Math.min(H * .93, W * .62), fx = mob ? W / 2 : W * .37, y0 = mob ? 26 : Math.max(28, (H - h) * .45), yh = y0 + h * .46, G1 = h * .335, G2 = h * (mob ? .125 : .135), foot = y0 + h * .985;
+    const X = d => { const a = Math.abs(d), s = Math.sign(d); return -s * (a < 1 ? G1 * Math.sin(a * Math.PI / 2) : G1 + G2 * (1 - Math.pow(.93, a - 1)) / .0726); }, sc = d => 1 / (1 + .125 * Math.pow(X(d) / h, 2) / (1 + .22 * Math.abs(X(d) / h))), Yr = d => yh + (y0 - yh) * sc(d);
+    // الظل على الأرض
+    const it = L.map((o, i) => ({ o, i, d:i - fpos })).filter(q => { const x = fx + X(q.d); return x > -h * .3 && x < W + h * .3; }).sort((a, b) => Math.abs(b.d) - Math.abs(a.d));
+    for (const { d } of it) { const s = sc(d), x = fx + X(d), a = Math.min(1, Math.abs(d)), yy = yh + (foot - yh) * s, rw = h * mix(.27, .10, a) * s; const q = g.createRadialGradient(x, 0, 0, x, 0, rw); q.addColorStop(0, `rgba(51,16,28,${mix(.26, .16, a)})`); q.addColorStop(1, 'rgba(51,16,28,0)'); g.save(); g.translate(0, yy); g.scale(1, .13); g.fillStyle = q; g.fillRect(x - rw, -rw, 2 * rw, 2 * rw); g.restore(); }
+    // الأنبوب الذهبي
+    const pts = []; for (let d = -Math.max(3, fpos + 3); d <= Math.max(4, L.length - fpos + 4, 14); d += .25) pts.push([fx + X(d), Yr(d)]); const tube = (w, c, o) => { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1] + o) : g.moveTo(p[0], p[1] + o)); g.lineWidth = w; g.strokeStyle = c; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
+    const rw = Math.max(5, h * .0125); tube(rw, '#8d6325', 0); tube(rw * .7, '#c1924a', -rw * .1); tube(rw * .26, '#f2d9a4', -rw * .24);
+    let busy = false; spots = [];
+    for (const { o, i, d } of it) { if (o.in < 1) { o.in = still ? 1 : Math.min(1, o.in + dt / 520); busy = true; } const pk = i === hov && Math.abs(d) > .6 ? 1 : 0; o.pk += (pk - o.pk) * .16; if (Math.abs(pk - o.pk) > .01) busy = true;
+      const a = Math.min(1, Math.abs(d)), s = sc(d), ang = 90 * ease(a) * (1 - .42 * o.pk) * (d > 0 ? 1 : -1), drop = (1 - (1 - Math.pow(1 - o.in, 3))) * h * .55, x = fx + X(d), yy = Yr(d) - drop, hh = h * s;
+      g.globalAlpha = cl(o.in * 2.5); if (!piece(g, o.n, ang, x, yy, hh, sway * (.75 + .25 * Math.sin(i * 1.9)) + (still ? 0 : Math.sin(t / 1500 + i) * .0035 * (1 - a)))) { pics[strip(o.n)] && (pics[strip(o.n)].cb = railKick); pics[hang(o.n)].cb = railKick; } g.globalAlpha = 1; spots.push([i, x, hh * wd(Math.abs(ang)) * .27, yy, hh]); }
+    // تلاشي الأطراف
+    g.globalCompositeOperation = 'destination-out'; const fade = (x0, x1) => { const q = g.createLinearGradient(x0, 0, x1, 0); q.addColorStop(0, '#000'); q.addColorStop(1, '#0000'); g.fillStyle = q; g.fillRect(Math.min(x0, x1), 0, Math.abs(x1 - x0), H); };
+    if (!mob) { const e = W - Math.max(0, W / 2 - 620) - Math.max(W * .04, 18) - Math.min(W * .3, 350); fade(e + 20, e - W * .10); g.fillStyle = '#000'; g.fillRect(e + 19, 0, W, H); } fade(0, W * .05); g.globalCompositeOperation = 'source-over';
+    info(Math.round(fpos)); return !still && (busy || idle < 400 || Math.abs(tg - fpos) > .001 || Math.abs(sway) > .0008 || Math.abs(sv) > .0004 || drag || !document.hidden);
+  };
+  railKick = loop(sec2, draw); const hit = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; for (let q = spots.length - 1; q >= 0; q--) { const [i, sx, w, sy, h] = spots[q]; if (Math.abs(x - sx) < w && y > sy && y < sy + h) return i; } return -1; };
+  cv.onpointerdown = e => { drag = { x:e.clientX, l:e.clientX, m:0 }; cv.setPointerCapture(e.pointerId); railKick(); };
+  cv.onpointermove = e => { if (drag) { const dx = e.clientX - drag.l; drag.l = e.clientX; drag.m += Math.abs(dx); if (drag.m > 6) scrollBy({ top:dx * STEP() / (cv.clientHeight * .24), behavior:'instant' }); } else { hov = hit(e); cv.style.cursor = hov >= 0 ? 'pointer' : ''; } railKick(); };
+  cv.onpointerup = e => { if (drag && drag.m < 7) { const i = hit(e); if (i >= 0) { if (i === Math.round(fpos)) location.hash = 'p-' + L[i].p.id; else goto(i); } } drag = null; hov = -1; }; cv.onpointercancel = () => drag = null; cv.onpointerleave = () => { hov = -1; };
+  cv.onkeydown = e => { const d = { ArrowLeft:1, ArrowRight:-1 }[e.key]; if (d) { e.preventDefault(); goto(Math.round(fpos) + d); } if (e.key === 'Enter' && L.length) location.hash = 'p-' + L[Math.round(fpos)].p.id; };
+}
+const reset = () => { Object.assign(F, { k:'all', c:'all', m:38, w:[] }); $('#q').value = $('#q2').value = ''; drawF(); list(true); };
+function search(q, jump) { const r = parse(q); Object.assign(F, { k:r.kind || 'all', c:r.color || 'all', m:cl(r.max || 38, 10, 38), w:r.words }); drawF(); list(); if (jump) { fpos = 0; sec2.scrollIntoView({ behavior:still ? 'instant' : 'smooth' }); } }
+$('#find').onsubmit = e => { e.preventDefault(); $('#q').blur(); $('#q2').value = $('#q').value; search($('#q').value, true); };
+$('#quick').innerHTML = ['دراعة سوداء', 'عباية عنابي', 'دانتيل', 'شيلة'].map(t => `<button type="button">${t}</button>`).join('');
+$('#quick').onclick = e => { if (e.target.matches('button')) { $('#q').value = $('#q2').value = e.target.textContent; search(e.target.textContent, true); } };
+$('#q2').oninput = e => search(e.target.value);
+$('#flt').addEventListener('change', e => { if (e.target.id === 'f-m') F.m = +e.target.value; else if (e.target.name) F[e.target.name] = e.target.value; else return; list(); }); $('#flt').onsubmit = e => e.preventDefault();
+$('#info').onclick = e => { const b = e.target.closest('[data-go]'); if (b) goto(Math.round(fpos) + +b.dataset.go); if (e.target.closest('[data-clr]')) reset(); };
+$('#vw').onclick = () => { const g = sec2.classList.toggle('g'); $('#vw').setAttribute('aria-pressed', g); sec2.scrollIntoView({ behavior:'instant' }); list(); };
+
+/* ===== الممشى ===== */
+const LOOKS = [['sequin','sequin_b_sh',1],['pleat','pleat_sh',1],['lace','lace_g'],['sky','sky_sh',1],['blazer','blazer'],['shine','shine_sh',1],['omani','omani'],['dhofari','dhofari']].map(([id, f, s]) => { const p = by(id); return { p, f, s, c:p.v.find(v => f.startsWith(v[1]))[0] }; }), sec3 = $('#walk');
+let lk = -1; const look = (i, force) => { if (i === lk && !force) return; lk = i; const { p, s, c } = LOOKS[i], rows = s ? [[p.t, p.p], ['الشيلة', SHAYLA]] : p.set ? [['العباية مع الشيلة واللبسة', p.p]] : [[p.t, p.p]];
+  $('#no').textContent = `الإطلالة ${i + 1}`; $('#look').innerHTML = `<h3>${p.v.length > 1 && p.k === 'dress' ? `${p.t} ${c}` : p.t}</h3><ul>${rows.map(r => `<li><span>${r[0]}</span><b>${money(r[1])}</b></li>`).join('')}</ul><div class="t"><span>الإطلالة كاملة</span><b>${money(p.p + (s ? SHAYLA : 0))}</b></div><button class="btn" data-look="${i}">اطلبي الإطلالة</button>`; };
+$('#look').onclick = e => { const b = e.target.closest('[data-look]'); if (b) { const l = LOOKS[+b.dataset.look]; S = { c:l.c, sh:!!l.s }; location.hash = 'p-' + l.p.id; } };
+{
+  sec3.style.height = `${LOOKS.length * 62 + 60}vh`; const cv = $('#rw'); let f = 0;
+  const draw = (t, dt) => { const [g, W, H] = fit(cv), [y, sp] = prog(sec3), rw = cl(y / sp) * (LOOKS.length - 1), rn = Math.round(rw), tg = rn + Math.sign(rw - rn) * Math.pow(Math.abs(rw - rn) * 2, 2.4) / 2; f += (tg - f) * (still ? 1 : 1 - Math.pow(.001, dt / 1000 * 1.5)); const mob = W < 861, h = mob ? Math.min(H * .60, H - 262, W * 1.35) : H * .90, fx = mob ? W * .5 : W * .47, vx = mob ? W * .98 : W * .90, y0 = mob ? H * .08 + h : H * .965, yh = y0 - h * .62;
+    for (let i = LOOKS.length - 1; i >= 0; i--) { const e = i - f; if (e < -1.05) continue; const near = e < 0 ? 1 - e * .75 : 1 / (1 + .52 * e), x = e < 0 ? fx - Math.pow(-e, 1.4) * W * (mob ? 1 : .55) : vx + (fx - vx) * near, base = yh + (y0 - yh) * near, hh = h * near, al = e < 0 ? cl(1 + e * 1.15) : cl(1.25 - e * .16), n = LOOKS[i].f, bl = e > 3.1 ? 2 : e > 1.35 ? 1 : 0, im = pic(bl ? `a/${n}_b${bl}.webp` : img(n)); if (e < 3 && !pics[img(n)]) pic(img(n)); if (!im.ok) { im.cb = walkKick; continue; }
+      const w = hh * 625 / 956, st = still ? 0 : Math.sin(f * 9 + i * 2) * Math.min(1, Math.abs(tg - f) * 5), by0 = base - Math.abs(st) * hh * .012, r = w * .42; const q = g.createRadialGradient(x, 0, 0, x, 0, r); q.addColorStop(0, `rgba(51,16,28,${.30 * al * near})`); q.addColorStop(1, 'rgba(51,16,28,0)'); g.save(); g.translate(0, base - hh * .012); g.scale(1, .14); g.fillStyle = q; g.fillRect(x - r, -r, 2 * r, 2 * r); g.restore();
+      g.save(); g.globalAlpha = al; g.translate(x, by0); g.rotate(st * .012); g.drawImage(im, -w / 2, -hh, w, hh); g.restore(); }
+    look(Math.round(f)); return !still && Math.abs(tg - f) > .0008; };
+  var walkKick = loop(sec3, draw);
+}
+
+/* ===== المقاس ===== */
+$('#stb').innerHTML = SZ.map(s => `<tr><td>${s[0]}</td><td>${s[1]}</td><td>${s[2]}</td></tr>`).join('');
+let found = '';
+function size() {
+  const l = +$('#sl').value, w = +$('#sw').value, s = SZ.find(s => s[1] >= l && s[2] >= w); $('#slv').textContent = l; $('#swv').textContent = w; found = s ? s[0] : 'تفصيل';
+  $('#sz').textContent = s ? s[0] : '+'; const dl = s ? s[1] - l : 0, dw = s ? s[2] - w : 0;
+  $('#szt').textContent = !s ? 'قياسك أكبر من المقاسات الجاهزة، فالأنسب لك التفصيل.' : dl >= 1.5 || dw >= 2 ? `${[dl >= 1.5 ? `أطول من عبايتك بـ ${dl} إنش` : '', dw >= 2 ? `أوسع بـ ${dw} إنش` : ''].filter(Boolean).join(' و')}. تعديل القطعة الجاهزة يزيد ${money(2)}.` : 'قريب من عبايتك في الطول والعرض.';
+  $('#szb').textContent = !s ? 'روحي للتفصيل' : mySize === s[0] ? 'هذا مقاسك المعتمد' : 'اعتمدي المقاس'; [...$('#stb').rows].forEach((r, i) => r.setAttribute('aria-current', !!s && SZ[i] === s));
+  const H = 330 + (l - 50) * 14, W = 62 + (w - 17) * 6.5, x = 262, y = 62, h = y + H, hw = W * 1.85, cy = y + 92;
+  $('#ssvg').innerHTML = `<path d="M${x - 30} ${y}Q${x} ${y + 24} ${x + 30} ${y}L${x + W * .92} ${y + 20}Q${x + W + 42} ${y + 88} ${x + W + 78} ${y + 208}L${x + W + 22} ${y + 226}Q${x + W + 8} ${y + 150} ${x + W} ${cy + 16}Q${x + W + 6} ${y + H * .6} ${x + hw} ${h}Q${x} ${h + 20} ${x - hw} ${h}Q${x - W - 6} ${y + H * .6} ${x - W} ${cy + 16}Q${x - W - 8} ${y + 150} ${x - W - 22} ${y + 226}L${x - W - 78} ${y + 208}Q${x - W - 42} ${y + 88} ${x - W * .92} ${y + 20}Z" fill="#8a5a62"/>
+  <g fill="none" stroke="#33101c" stroke-width="3" opacity=".55"><path d="M${x} ${y + 14}V${h + 9}M${x - W * .5} ${y + H * .5}Q${x - W * .6} ${y + H * .8} ${x - hw * .55} ${h + 6}M${x + W * .5} ${y + H * .5}Q${x + W * .6} ${y + H * .8} ${x + hw * .55} ${h + 6}"/></g>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M${x - W + 5} ${cy}H${x + W - 5}M${x - W + 5} ${cy - 10}v20M${x + W - 5} ${cy - 10}v20"/></g><text x="${x}" y="${cy - 16}" style="fill:#fff">العرض ${w}</text>
+  <g stroke="#b48739" stroke-width="4" stroke-linecap="round"><path d="M38 ${y + 4}V${h}M26 ${y + 4}h24M26 ${h}h24"/></g><text x="64" y="${y + H / 2}" transform="rotate(-90 64 ${y + H / 2})">الطول ${l}</text>`;
+}
+$('#sl').oninput = $('#sw').oninput = size;
+$('#szb').onclick = () => { if (found === 'تفصيل') { $('#tailor').scrollIntoView(); return; } mySize = found; store.set('size', mySize); size(); toast(`حفظنا مقاسك ${mySize}`); };
+
+
+/* ===== التفصيل ===== */
+const T = { cut:'kloosh', c:'عنابي' };
+$('#cuts').innerHTML = CUTS.map(([k, n]) => `<label><input type="radio" name="cut" value="${k}" ${k === T.cut ? 'checked' : ''}><span><img src="${img('c_' + k)}" width="625" height="956" loading="lazy" alt="">${n}</span></label>`).join('');
+sw('#tc', 'tc', T.c);
+const opt = (id, a, v) => $(id).innerHTML = '<option value="">ما أعرف</option>' + a.map(x => `<option ${x === v ? 'selected' : ''}>${x}</option>`).join('');
+opt('#tl', [50,51,52,53,54,55,56,57,58]); opt('#tw', [21.5,22,22.5,23,24,25,26]); opt('#ts', [27,27.5,28,28.5,29,29.5,30,31]);
+const tshow = () => { const u = img('c_' + T.cut); $('#timg').src = u; $('#timg').alt = `عباية ${CUTS.find(c => c[0] === T.cut)[1]} باللون ${T.c}`; const t = $('#tint'); t.style.setProperty('--m', `url(${new URL(u, document.baseURI).href})`); t.style.setProperty('--c', C[T.c]); $('#tcn').textContent = T.c; };
+$('#tf').addEventListener('input', e => { if (e.target.name === 'cut') T.cut = e.target.value; if (e.target.name === 'tc') T.c = e.target.value; tshow(); });
+$('#tf').onsubmit = e => { e.preventDefault(); const g = i => $(i).value.trim(); add({ tailor:1, cut:T.cut, c:T.c, l:g('#tl'), w:g('#tw'), s:g('#ts'), n:g('#tn') }); };
+
+
+/* ===== صفحة القطعة ===== */
+let S = null, spinId = 0;
+function spin(cv, n, first) { const id = ++spinId; let a = first && !still ? 90 : 0, tg = 0, dr = null, raf = 0; pic(strip(n)); const draw = () => { raf = 0; if (id !== spinId || !cv.isConnected) return; const [g, W, H] = fit(cv), h = Math.min(H * .94, W * 1.6), y = (H - h) * .3 + h * RAILY; g.lineCap = 'round'; for (const [w, c, o] of [[9, '#8d6325', 0], [6, '#c1924a', -1], [2.200, '#f2d9a4', -2]]) { g.beginPath(); g.moveTo(-9, y + o); g.lineTo(W + 9, y + o); g.lineWidth = w; g.strokeStyle = c; g.stroke(); }
+    if (!dr) a += (tg - a) * .075; const ok = piece(g, n, a, W / 2, y, h, (tg - a) * .0004); if (!ok) pics[hang(n)].cb = kick; pics[strip(n)].cb = kick; if (dr || Math.abs(tg - a) > .3) kick(); }; const kick = () => { if (!raf) raf = requestAnimationFrame(draw); };
+  cv.onpointerdown = e => { dr = { x:e.clientX, a }; cv.setPointerCapture(e.pointerId); kick(); }; cv.onpointermove = e => { if (dr) { a = cl(dr.a + (dr.x - e.clientX) * .55, -90, 90); kick(); } }; cv.onpointerup = cv.onpointercancel = () => { dr = null; kick(); }; kick(); }
+function detail(p) {
+  S = Object.assign({ c:F.c !== 'all' && p.v.some(v => v[0] === F.c) ? F.c : p.v[0][0], sh:false, z:p.k === 'shayla' ? '' : mySize }, S || {}); let seen = '';
+  const draw = () => {
+    const v = p.v.find(v => v[0] === S.c) || p.v[0], tot = p.p + (S.sh ? SHAYLA : 0), key = v[1] + S.sh, keepV = key === seen && $('#pdc .v'), html = `<h2 id="pdt">${p.t}</h2><div class="pr" aria-live="polite">${money(tot)}</div><ul>${p.f.map(f => `<li>${f}</li>`).join('')}</ul>
+    ${p.v.length > 1 ? `<fieldset style="border:0;padding:0;margin:0"><legend class="lab">اللون: ${v[0]}</legend><div class="seg sw">${p.v.map(x => `<label><input type="radio" name="dc" value="${x[0]}" aria-label="${x[0]}" ${x === v ? 'checked' : ''}><span><i style="--c:${C[x[0]]}"></i></span></label>`).join('')}</div></fieldset>` : ''}
+    ${p.k !== 'shayla' ? `<fieldset style="border:0;padding:0;margin:0"><legend class="lab">المقاس${mySize ? `، مقاسك ${mySize}` : ''}</legend><div class="seg">${[...SZ.map(s => s[0]), 'قياس خاص'].map(z => `<label><input type="radio" name="dz" value="${z}" ${S.z === z ? 'checked' : ''}><span>${z}</span></label>`).join('')}</div></fieldset>` : ''}
+    ${p.k === 'dress' ? `<label class="tog"><input type="checkbox" id="dsh" ${S.sh ? 'checked' : ''}>أضيفي الشيلة بـ ${money(SHAYLA)}</label>` : ''}
+    <button class="btn" id="dadd">أضيفيها للسلة</button><div class="lk">${p.k !== 'shayla' ? '<a href="#size" data-x>ما أعرف مقاسي</a> · ' : ''}<a href="https://www.instagram.com/p/${p.post}/" target="_blank" rel="noopener">القطعة الأصلية في إنستغرام</a></div>`;
+    if (!keepV) { $('#pdc').innerHTML = `<div class="v">${S.sh ? `<img src="${img(v[1] + '_sh')}" alt="${p.t} مع الشيلة">` : `<canvas role="img" aria-label="${p.t}، ${v[0]}"></canvas><span>اسحبي ولفّيها</span>`}</div><div class="t"></div>`; }
+    $('#pdc .t').innerHTML = html; if (!keepV && !S.sh) { const first = !seen; requestAnimationFrame(() => spin($('#pdc canvas'), v[1], first)); } seen = key;
+  };
+  if (!$('#pd').open) { $('#pdc').innerHTML = ''; $('#pd').showModal(); $('#pd').focus({ preventScroll:true }); } draw(); $('#pd').scrollTop = 0;
+  $('#pdc').onchange = e => { const n = e.target.name || e.target.id; if (n === 'dc') S.c = e.target.value; if (n === 'dz') S.z = e.target.value; if (n === 'dsh') S.sh = e.target.checked; const sel = e.target.id ? '#dsh' : `[name=${n}][value="${e.target.value}"]`; draw(); $('#pdc').querySelector(sel)?.focus({ preventScroll:true }); };
+  $('#pdc').onclick = e => { if (e.target.id !== 'dadd') return; if (p.k !== 'shayla' && !S.z) { toast('اختاري المقاس أول'); $('#pdc [name=dz]').focus(); return; } add({ id:p.id, c:S.c, z:S.z, sh:S.sh }); };
+}
+function route() { const m = location.hash.match(/^#p-(.+)$/), p = m && by(m[1]); if (p) detail(p); else { S = null; if ($('#pd').open) $('#pd').close(); } }
+$('#pd').addEventListener('close', () => { S = null; spinId++; if (location.hash.startsWith('#p-')) history.replaceState(null, '', location.pathname + location.search); });
+addEventListener('hashchange', route);
+
+/* ===== السلة والرسالة ===== */
+const cutN = k => CUTS.find(c => c[0] === k)?.[1] || '';
+const line = b => b.tailor ? { t:`تفصيل ${cutN(b.cut)}`, d:[b.c, b.l && `طول ${b.l}`, b.w && `عرض ${b.w}`, b.s && `كم ${b.s}`, b.n].filter(Boolean).join('، '), p:null, i:'c_' + b.cut } : (p => ({ t:p.t, d:[b.c, b.z && (b.z === 'قياس خاص' ? b.z : `مقاس ${b.z}`), b.sh && 'مع الشيلة'].filter(Boolean).join('، '), p:p.p + (b.sh ? SHAYLA : 0), i:(p.v.find(v => v[0] === b.c) || p.v[0])[1] + (b.sh ? '_sh' : '') }))(by(b.id));
+function add(b) { bag.push(b); store.set('bag', bag); badge(); if ($('#pd').open) $('#pd').close(); const e = $('#bagb'); e.classList.remove('pop'); void e.offsetWidth; e.classList.add('pop'); openBag(); }
+const badge = () => $('#bagb b').textContent = bag.length;
+let town = store.get('town', '');
+function message() { const L = bag.map(line), sum = L.reduce((s, l) => s + (l.p || 0), 0), t = L.some(l => l.p === null); return `السلام عليكم الأنوار\nأبغي أطلب:\n${L.map((l, i) => `${i + 1}. ${l.t} (${l.d})${l.p === null ? '' : `: ${money(l.p)}`}`).join('\n')}\n${sum ? `المجموع: ${money(sum)}${t ? ' + سعر التفصيل' : ''}\n` : ''}${town ? `التوصيل إلى: ${town}\n` : ''}هل القطع متوفرة؟`; }
+function drawBag() {
+  badge(); $('#items').innerHTML = bag.length ? bag.map((b, i) => { const l = line(b); return `<div class="it"><div class="p"><img src="${img(l.i)}" width="625" height="956" alt=""></div><div><b>${esc(l.t)}</b><small>${esc(l.d)}</small><button data-rm="${i}">حذف</button></div><strong>${l.p === null ? 'حسب التفصيل' : money(l.p)}</strong></div>`; }).join('') : '<p>سلتك فاضية. اختاري قطعة ومقاسها وترجع لك هنا.</p>';
+  if (!bag.length) { $('#ord').innerHTML = '<button class="btn" data-x style="width:100%">شوفي القطع</button>'; return; }
+  const s = bag.map(line).reduce((s, l) => s + (l.p || 0), 0);
+  $('#ord').innerHTML = `<div class="tot"><span>المجموع</span><b>${s ? money(s) : 'حسب التفصيل'}</b></div><label class="lab" for="town">ولايتك أو مدينتك</label><input class="f" id="town" maxlength="40" placeholder="مثال: نزوى" style="margin-bottom:12px"><div class="msg" id="msg"></div><p class="nt" style="margin-block:10px">هذا نموذج، فالرسالة تنسخ وما تنرسل. في الموقع المعتمد يفتح الزر واتساب الأنوار والرسالة مكتوبة.</p><button class="btn" id="send" style="width:100%">انسخي الرسالة</button>`;
+  $('#town').value = town; $('#msg').textContent = message(); $('#town').oninput = e => { town = e.target.value.trim(); store.set('town', town); $('#msg').textContent = message(); };
+  $('#send').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(message()); b.textContent = 'تم النسخ'; } catch { b.textContent = 'حددي الرسالة وانسخيها'; } setTimeout(() => b.isConnected && (b.textContent = 'انسخي الرسالة'), 1900); };
+}
+function openBag() { drawBag(); if (!$('#bag').open) $('#bag').showModal(); }
+$('#bagb').onclick = openBag;
+$('#items').onclick = e => { const b = e.target.closest('[data-rm]'); if (b) { bag.splice(+b.dataset.rm, 1); store.set('bag', bag); drawBag(); } };
+document.addEventListener('click', e => { if (e.target.closest('[data-x]')) e.target.closest('dialog')?.close(); else if (e.target.matches('dialog')) e.target.close(); });
+
+
+/* ===== العملة والتشغيل ===== */
+const prices = () => { document.querySelectorAll('[data-om]').forEach(e => e.textContent = money(+e.dataset.om)); drawF(); list(); look(Math.max(0, lk), true); size(); };
+$('#cur').value = cur; $('#cur').onchange = e => { cur = e.target.value; store.set('cur', cur); prices(); };
+prices(); tshow(); badge(); let lw = innerWidth; addEventListener('resize', () => { if (innerWidth !== lw) { lw = innerWidth; list(); } }); route();
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t && !a.hash.startsWith('#p-')) { e.preventDefault(); t.scrollIntoView({ behavior:still ? 'instant' : 'smooth' }); } }));
+}
+</script>
+</body>
+</html>

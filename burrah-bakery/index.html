@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نموذج موقع بُرَّة</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="نموذج موقع مخبز بُرَّة"><meta property="og:description" content="تصميم مقترح من Amigo: الباب ينفتح، والخبز يطير من الرف، وطلب جاهز للواتساب."><meta property="og:type" content="website"><meta property="og:url" content="https://burrah.ameen2009oman.workers.dev/"><meta property="og:image" content="https://burrah.ameen2009oman.workers.dev/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="نموذج تصميم لموقع مخبز ساوردو: منيو، صوصات، صندوق زاد، وطلب مسبق.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Baloo+Bhaijaan+2:wght@600;700&family=Mirza:wght@700&display=swap">
+<style>
+/* الألوان من هوية بُرَّة: كريمي، بني، ذهبي القمح */
+:root{color-scheme:light;--d:"Baloo Bhaijaan 2","IBM Plex Sans Arabic",system-ui,sans-serif;--cream:#f6e9d0;--paper:#fff8ea;--brown:#2b170d;--mid:#543621;--gold:#d08c2e;--vh:100vh}
+@supports(height:100svh){:root{--vh:calc(100svh - 28px)}}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;background:var(--cream)}
+body{margin:0;padding-bottom:28px;background:var(--cream);color:var(--brown);font:500 18px/1.7 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px)}p{margin:0}img{height:auto}img,canvas{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+[hidden]{display:none!important}a{color:inherit}bdi{unicode-bidi:isolate}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{border:0;cursor:pointer;background:var(--brown);color:var(--cream);border-radius:99px;min-height:48px;padding:10px 24px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.96)}.btn.l{background:var(--cream);color:var(--brown)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;z-index:30;inset:14px max(3vw,14px) auto;display:flex;align-items:center;gap:8px;pointer-events:none}
+nav>*{pointer-events:auto}
+nav .pill{background:var(--paper);border-radius:99px;min-height:46px;padding:0 18px;display:inline-flex;align-items:center;gap:20px;border:0;cursor:pointer;text-decoration:none;font-weight:600;font-size:16px;box-shadow:0 2px 14px #2b170d26}
+nav .logo{font:700 40px/1 Mirza,var(--d);padding:9px 24px 0;min-height:56px;background:var(--brown);color:#ffe9bd;box-shadow:0 0 0 2px #e0a94a,0 3px 16px #0005}nav .links a{text-decoration:none}nav .links a:hover{color:#a5631a}
+nav .sp{flex:1}#bag b{background:var(--gold);color:#241206;border-radius:99px;min-width:26px;height:26px;display:grid;place-items:center;font-size:14px;padding:0 6px}
+#bag.pop b{animation:pop .4s}@keyframes pop{50%{transform:scale(1.5)}}
+nav .mm{display:none}@media(max-width:820px){nav .links{display:none}nav .mm{display:inline-flex}nav{gap:6px}nav .pill{padding:0 14px;gap:9px}nav .logo{padding-inline:17px;font-size:35px;min-height:50px}}
+#tag{position:fixed;z-index:29;inset:auto 0 0;height:28px;display:grid;place-items:center;background:var(--brown);color:var(--cream);font-size:13px;line-height:1;white-space:nowrap}
+</style>
+<nav aria-label="القائمة">
+  <a class="pill logo" href="#top">بُرَّة</a>
+  <div class="pill links"><a href="#menu" data-en="Breads">الأخباز</a><a href="#inside" data-en="Inside the loaf">من الداخل</a><a href="#sauces" data-en="Sauces">الصوصات</a><a href="#zad" data-en="Zad box">زاد بُرَّة</a><a href="#visit" data-en="Visit">الفروع</a></div>
+  <span class="sp"></span>
+  <a class="pill mm" href="#menu" data-en="Menu">المنيو</a>
+  <button class="pill" id="lang" lang="en">English</button>
+  <a class="pill" id="bag" href="#order"><span data-en="Basket">السلة</span><b>0</b></a>
+</nav>
+<div id="tag" data-en="Concept by Amigo, not Burrah's official site">نموذج من Amigo، مو الموقع الرسمي لبُرَّة</div>
+
+<style>
+.scene{position:relative}.stick{position:sticky;top:0;height:var(--vh);overflow:hidden}.full{height:100vh}@supports(height:100lvh){.full{height:100lvh}}
+#top{height:400vh;background:#5a7fae}#top canvas{visibility:hidden}#top canvas,#top .poster,#bye canvas{max-width:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero{position:absolute;inset:auto 0 0;--gap:0px;padding:90px max(5vw,18px) calc(max(3vh,46px) + var(--gap));color:#fff8ea;text-align:center;background:linear-gradient(#0000,#1d0e06b8 60%,#1d0e06d9)}
+.hero h1{font-size:clamp(40px,5.8vw,78px)}.hero p{font-size:clamp(18px,1.6vw,22px);max-width:46ch;margin:8px auto 20px}.hero .btn{pointer-events:auto}
+
+.shelf{position:absolute;inset:auto 0 7vh;text-align:center;opacity:0;pointer-events:none}.shelf span{background:var(--paper);border-radius:99px;padding:12px 26px;font:700 clamp(20px,2.4vw,30px)/1.2 var(--d);display:inline-block}
+@supports(height:100lvh){.hero,#bye .c{--gap:calc(100lvh - 100svh)}}#fly{position:absolute;top:0;left:0;width:100%;height:0;z-index:8;pointer-events:none;overflow:hidden}#fly img{position:absolute;left:0;top:0;width:640px;max-width:none;transform-origin:0 0;visibility:hidden}
+</style>
+<header class="scene" id="top">
+  <div class="stick full">
+    <picture><source media="(max-aspect-ratio:4/5)" srcset="a/shop_p_00.webp"><img class="poster" src="a/shop_l_00.webp" alt="واجهة مخبز بجدار جصي وباب خشبي منقوش وفوقه اسم بُرَّة مضيء"></picture>
+    <canvas id="shop" aria-hidden="true"></canvas>
+    <div class="hero" id="heroT"><h1 data-en="Sourdough from our land">ساوردو من أرضنا</h1><p data-en="Six loaves, naturally leavened and slowly proofed. Scroll and the door opens.">ست خبزات بخميرة طبيعية وتخمير طويل. انزل وينفتح لك الباب.</p><a class="btn l" href="#menu" data-en="Order now">اطلب الحين</a></div>
+    <div class="shelf" id="shelfT"><span data-en="Pick your loaf">اختر خبزتك</span></div>
+  </div>
+</header>
+<div id="fly" aria-hidden="true"></div>
+
+<style>
+#menu{padding-block:clamp(70px,10vh,120px);scroll-margin-top:-50px}
+#menu .head{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between;margin-bottom:34px}#menu .head p{max-width:40ch;color:var(--mid)}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;direction:ltr}[dir=rtl] .card{direction:rtl}
+.card{background:var(--paper);border-radius:26px;padding:18px 20px 20px;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:640/540;object-fit:contain}.card{position:relative}.bd{position:absolute;top:14px;inset-inline-start:14px;z-index:1;background:#e3efcf;color:#23420f;border-radius:99px;padding:5px 13px;font-size:14px;font-weight:600;line-height:1.4}.bd.lo{background:#ffdf9e;color:#5a3200}.bd.no{background:#2b170d;color:#fff3da}
+#staff{margin-top:26px;background:#ecd5a8;border-radius:24px;padding:6px 22px}#staff summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:48px}#staff p{max-width:64ch;margin-bottom:12px}#sr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 34px;padding-bottom:16px}#sr>div{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1.5px solid #2b170d22;padding:6px 0;font-weight:600}
+@media(max-width:900px){#sr{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.card{padding-top:26px}.bd{top:8px;inset-inline-start:8px;font-size:13px;padding:3px 10px}}
+.card h3{font-size:clamp(23px,2.3vw,31px)}.card p{color:var(--mid);font-size:17px;line-height:1.6;margin-top:4px;flex:1}
+.card .al{font-size:15.5px;flex:none;color:#8a3a14;margin-top:8px}
+.card .ft{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px}.price{font:700 clamp(23px,2.2vw,30px)/1 var(--d);white-space:nowrap}.price small{font:600 15px "IBM Plex Sans Arabic"}
+@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:8px 12px 12px;border-radius:20px}.card p{font-size:16px}.card .al{font-size:15px}.card .ft{flex-direction:column;align-items:stretch}.card .btn{padding-inline:10px}}
+</style>
+<main>
+<section id="menu"><div class="wrap">
+  <div class="head"><h2 data-en="Straight off the shelf">من الرف لسلتك</h2><p data-en="Weights and prices follow Burrah's published menu, December 2026. Availability is sample data.">الأوزان والأسعار حسب منيو بُرَّة المنشور في ديسمبر 2026. التوفر بيانات تجريبية.</p></div>
+  <div id="grid"></div>
+  <details id="staff"><summary data-en="Try the bakery's side: change today's stock">جرّب جهة المخبز: غيّر المتوفر اليوم</summary><p data-en="The bakery changes the count from a phone and customers see it here right away. These numbers are samples and change on your device only.">المخبز يغيّر العدد من جواله، والزبون يشوفه هنا مباشرة. الأعداد تجريبية وتتغير على جهازك بس.</p><div id="sr"></div></details>
+</div></section>
+
+<style>
+#inside{display:grid;position:relative}#inside>*{grid-area:1/1}
+.jst{position:sticky;top:0;height:var(--vh);z-index:2;pointer-events:none;overflow:hidden;align-self:start}
+.jbox{position:absolute;inset-block:0;inset-inline-end:1vw;width:56vw}.jbox s{position:absolute;left:50%;top:14%;width:34%;aspect-ratio:3/4;margin-left:-17%;border-radius:50%;background:radial-gradient(closest-side,#fff7,#fff0);opacity:0;animation:st 6s linear infinite;z-index:2}.jbox s:nth-of-type(2){animation-delay:-2s;margin-left:-32%}.jbox s:nth-of-type(3){animation-delay:-4s;margin-left:-2%}@keyframes st{0%{transform:translateY(40%) scale(.5);opacity:0}35%{opacity:.75}100%{transform:translate(12%,-60%) scale(1.5);opacity:0}}
+.jbox u{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9c0;opacity:0;animation:mo 9s linear infinite}@keyframes mo{0%{transform:translateY(8vh);opacity:0}30%,70%{opacity:.7}100%{transform:translate(5vw,-26vh);opacity:0}}.jst:not(.on) s,.jst:not(.on) u{animation-play-state:paused}.jbox canvas{position:absolute;inset:0;margin:auto;width:min(50vw,96vh);aspect-ratio:640/540}
+.jbox::before{content:"";position:absolute;inset:50% 0 auto;margin:min(17vw,33vh) auto 0;width:min(34vw,64vh);height:46px;border-radius:50%;background:radial-gradient(closest-side,#0007,#0000)}
+.jbox img{position:absolute;max-width:none;visibility:hidden}
+.pan{height:125vh}.pan>div{position:sticky;top:0;height:var(--vh);display:grid;align-content:center;justify-items:start;gap:14px;width:44vw;padding-inline-start:max(5vw,calc(50vw - 570px))}
+.pan h3{font-size:clamp(46px,6.2vw,96px);line-height:1.15}.pan p{font-size:clamp(20px,1.7vw,25px);max-width:24ch;line-height:1.5}.pan .m{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:8px}
+@media(max-width:820px){.jbox{inset:0 0 auto;width:100%;height:54%}.jbox canvas{inset:auto 0 0;width:min(98vw,58vh)}.jbox::before{inset:auto 0 -8px;margin:0 auto;width:64vw}
+.pan{height:104vh}.pan>div{width:100%;align-content:start;padding:calc(var(--vh)*.57) 22px 0;gap:8px}.pan h3{font-size:clamp(38px,11.5vw,60px)}.pan p{font-size:19px}.pan p{max-width:34ch}}
+</style>
+<section id="inside" aria-label="الخبز من الداخل">
+  <div id="pans"></div>
+  <div class="jst" aria-hidden="true"><div class="jbox" id="jbox"><canvas id="loaf" width="1440" height="1215"></canvas></div></div>
+</section>
+
+<style>
+#sauces{position:relative;color:var(--paper);overflow:hidden}
+#sauces .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:max(var(--vh),760px);gap:20px}
+#pour{align-self:start;height:max(var(--vh),760px);width:100%;object-fit:contain;object-position:50% 0}
+.sx{align-self:center;padding-block:92px 40px}.sx h2{font-size:clamp(31px,3.7vw,50px)}.sx>p{max-width:44ch;margin-top:8px}
+.jar{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:22px;align-items:center;margin-top:16px}.jar h3{font-size:clamp(36px,4vw,58px);line-height:1.3}.jar p{line-height:1.55}.jar .al{margin-top:8px;font-size:16.5px;font-weight:600;color:#ffe0ad}
+.heat{margin-top:22px;max-width:560px}.heat b{font-weight:600}.trk{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:12px}
+.trk::before{content:"";position:absolute;inset:18px 12.5% auto;height:12px;border-radius:9px;background:linear-gradient(to left,#e5361b,#f2b21c,#7fae2d,#5b9fe0)}[dir=ltr] .trk::before{background:linear-gradient(to right,#5b9fe0,#7fae2d,#f2b21c,#e5361b)}
+[dir=rtl] .trk::before{background:linear-gradient(to left,#5b9fe0,#7fae2d,#f2b21c,#e5361b)}
+.trk button{background:none;border:0;cursor:pointer;padding:0 0 6px;display:grid;justify-items:center;gap:8px;position:relative;font-size:16px;line-height:1.35;min-height:96px;align-content:start}
+.trk button::before{content:"";width:48px;height:48px;border-radius:50%;background:var(--paper);transform:scale(.5);transition:transform .35s cubic-bezier(.3,1.7,.5,1)}.trk button[aria-checked=true]::before{transform:scale(1)}.trk button strong{display:block;font:700 22px/1.1 var(--d)}.trk span{text-align:center}
+@media(max-width:820px){#sauces .in{grid-template-columns:minmax(0,1fr);gap:0}#pour{height:45vh;order:-1}.sx{padding-block:6px 60px}.jar{grid-template-columns:104px minmax(0,1fr);gap:14px;margin-top:16px}.heat{margin-top:22px}}
+</style>
+<section id="sauces"><div class="wrap in">
+  <div class="sx"><h2 data-en="Four sauces, one heat scale">أربع صوصات على مقياس الحرارة</h2><p data-en="Move along the scale and watch it pour. 250 ml each.">اختر درجتك وشوفها تنصب على الشريحة. كل برطمان 250 مل.</p>
+    <div class="heat"><div class="trk" role="radiogroup" id="trk" aria-label="درجة الحرارة"></div></div>
+    <div class="jar" aria-live="polite"><img id="jarI" alt="" width="420" height="540"><div><h3 id="jarN"></h3><p id="jarD"></p><p class="al" id="jarA"></p></div></div>
+  </div>
+  <canvas id="pour" width="1224" height="1453" role="img" aria-label="صوص ينصب على شريحة ساوردو"></canvas>
+</div></section>
+
+<style>
+#zad{height:260vh;background:#e2b673}#zad .stick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:10px}
+#zadC{width:100%;max-height:92vh;object-fit:contain}#zad ul{list-style:none;margin:20px 0 26px;padding:0;font-size:19px}#zad li{padding:9px 0;border-bottom:1.5px solid #2b170d33;opacity:.35;transition:opacity .4s}#zad li.on{opacity:1}
+#zad .t p{max-width:40ch}#zad .m{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}#zad .price{font-size:44px}
+@media(max-width:820px){#zad .stick{grid-template-columns:minmax(0,1fr);align-content:center;padding-top:70px;gap:0}#zadC{order:-1;height:42vh}#zad ul{font-size:16px;margin:8px 0 12px}#zad li{padding:4px 0}#zad h2{font-size:36px}#zad .price{font-size:32px}#zad .t{padding-bottom:44px}}
+#win{background:#3a1f11;color:var(--paper)}#win .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:30px;padding-block:70px}#win img{width:min(100%,430px);margin-inline:auto;animation:fl 5s ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-10px) rotate(-3deg)}to{transform:translateY(12px) rotate(3deg)}}#win p{margin:14px 0 22px;max-width:46ch;font-size:18px}
+#keep .wrap{padding-block:80px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:34px;align-items:start}#keep h2{font-size:clamp(31px,3.8vw,48px)}#keep dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}#keep dt{font:700 28px/1.2 var(--d);color:#9a5512}#keep dd{margin:6px 0 0}
+@media(max-width:760px){#win .wrap,#keep .wrap,#keep dl{grid-template-columns:minmax(0,1fr)}#win img{width:260px}#keep dl{gap:18px}}
+</style>
+<section class="scene" id="zad"><div class="stick wrap">
+  <div class="t"><h2 data-en="Zad Burrah">زاد بُرَّة</h2><p data-en="A gift box that packs itself while you scroll. Pre-order only, not sold over the counter.">صندوق هدية يترتب قدامك. بالحجز المسبق فقط، وما ينباع مباشرة في المحل.</p>
+    <ul id="zl"><li data-en="Malghouma Special loaf">خبزة ملغومة سبيشل</li><li data-en="Wahaj sauce">صوص وهج</li><li data-en="Pesto sauce">صوص بيستو</li><li data-en="Zumurrud sauce">صوص زُمُرُّد</li><li data-en="Kunuz sauce">صوص كنوز</li></ul>
+    <div class="m"><span class="price"><bdi>18</bdi> <small data-en="OMR">ر.ع</small></span><button class="btn" data-add="zad" data-en="Pre-order the box">احجز الصندوق</button></div></div>
+  <canvas id="zadC" width="1026" height="1080" role="img" aria-label="صندوق كرتون ينفتح وتدخله خبزة وأربعة برطمانات"></canvas>
+</div></section>
+
+<section id="win"><div class="wrap"><img src="a/muffin.webp" width="560" height="560" alt="مافن موز وشوكولاتة داكنة في ورق بني" loading="lazy"><div><h2 data-en="December's muffin">مافن ديسمبر</h2><p data-en="Banana and dark chocolate on natural leaven and brown flour. The price isn't published, so the bakery confirms it with your order.">موز وشوكولاتة داكنة، بخميرة طبيعية وطحين أسمر. سعره مو منشور، فالمخبز يأكده لك مع الطلب.</p><button class="btn l" data-add="muffin" data-en="Add to basket">أضفه للسلة</button></div></div></section>
+
+<section id="keep"><div class="wrap"><h2 data-en="Keep it good to the last slice">خلّها طيبة لآخر شريحة</h2><dl>
+  <div><dt data-en="On the counter">على الطاولة</dt><dd data-en="Closed tight in its bag, somewhere cool and dry, out of the sun.">في كيسها ومحكمة الإغلاق، بمكان بارد وجاف بعيد عن الشمس.</dd></div>
+  <div><dt data-en="For longer">لمدة أطول</dt><dd data-en="Freeze it. Take out only the slices you need.">جمّدها، وطلّع الشرائح اللي تحتاجها بس.</dd></div>
+  <div><dt data-en="Sauces">الصوصات</dt><dd data-en="Zumurrud's label says chilled, at 4°C or below.">ملصق زُمُرُّد يقول يحفظ مبرد عند 4 درجات أو أقل.</dd></div></dl></div></section>
+
+<style>
+#order{background:var(--paper)}#order .wrap{padding-block:90px}#order .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);margin-top:30px}
+.ln{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1.5px solid #2b170d1f}.ln img{width:76px;height:64px;object-fit:contain}.ln b{font:700 23px/1.2 var(--d);display:block}.ln small{font-size:16px;color:var(--mid)}
+.q{display:flex;align-items:center;gap:4px}.q button{width:44px;height:44px;border-radius:50%;border:0;background:var(--cream);cursor:pointer;font-size:21px;line-height:1}.q span{min-width:26px;text-align:center;font-weight:600}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font:700 32px/1 var(--d);padding-top:20px}.nt{font-size:16px;color:var(--mid);margin-top:10px}
+form{display:grid;gap:16px;align-content:start}label,legend{font-weight:600;display:block;margin-bottom:6px;padding:0}fieldset{border:0;margin:0;padding:0}
+input[type=text],select{width:100%;min-height:50px;border-radius:14px;border:1.5px solid #2b170d40;background:#fff;padding:8px 14px;font-size:17px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg label{font-weight:500;margin:0;position:relative}.seg input{position:absolute;opacity:0;inset:0}.seg span{display:block;padding:10px 18px;border-radius:99px;background:var(--cream);cursor:pointer;min-height:46px}.seg input:checked+span{background:var(--brown);color:var(--cream)}.seg input:disabled+span{opacity:.4;text-decoration:line-through;cursor:not-allowed}.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+#msg{background:#dff3cf;border-radius:18px 18px 18px 4px;padding:16px 18px;white-space:pre-line;color:#16240e}#out{display:grid;gap:12px;margin-top:4px}#err{color:#a02514;font-weight:600}
+@media(max-width:820px){#order .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="order"><div class="wrap"><h2 data-en="Your order, ready before you arrive">طلبك جاهز قبل ما توصل</h2>
+  <div class="g"><div><div id="cart"></div></div>
+  <form id="f" novalidate>
+    <fieldset><legend data-en="Branch">الفرع</legend><div class="seg"><label><input type="radio" name="br" id="br1" value="0" checked><span data-en="Al Khoudh 6">الخوض السادسة</span></label><label><input type="radio" name="br" id="br2" value="1"><span data-en="Al Maabilah 6">المعبيلة السادسة</span></label></div></fieldset>
+    <div><label for="day" data-en="Pick-up day">يوم الاستلام</label><select id="day"></select></div>
+    <fieldset><legend data-en="Time">الوقت</legend><div class="seg" id="slots"></div></fieldset>
+    <div><label for="nm" data-en="Name">الاسم</label><input type="text" id="nm" autocomplete="name"></div>
+    <div id="err" role="alert"></div>
+    <button class="btn" type="submit" data-en="Prepare the WhatsApp message">جهّز رسالة الواتساب</button>
+    <div id="out" hidden><div id="msg"></div><button class="btn l" type="button" id="cp" style="background:var(--cream)" data-en="Copy the message">انسخ الرسالة</button><p class="nt" data-en="This is a demo, so nothing is sent. On the live site this button opens the bakery's WhatsApp with the message ready.">هذا نموذج وما ينرسل منه شي. بالنسخة الفعلية الزر يفتح واتساب المخبز والرسالة جاهزة.</p></div>
+  </form></div>
+</div></section>
+
+<style>
+#visit{background:#33391f;color:var(--paper)}#visit .wrap{padding-block:90px}#visit .g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:clamp(20px,4vw,60px);margin-top:30px;align-items:start}#visit h3{font-size:29px}#visit .st{display:inline-block;margin-top:14px;padding:8px 18px;border-radius:99px;background:var(--gold);color:#241206;font-weight:600}
+#visit .ct{margin-top:12px}#visit .big{font:700 clamp(26px,2.8vw,37px)/1.4 var(--d)}#visit .g a{font-weight:600}
+@media(max-width:820px){#visit .g{grid-template-columns:minmax(0,1fr)}}
+#bye{height:200vh;background:#5a7fae}#bye .c{position:absolute;inset:auto 0 0;text-align:center;color:var(--paper);padding:130px 20px calc(70px + var(--gap,0px));background:linear-gradient(#0000,#1d0e06e6 70%)}#visit footer{margin-top:60px;padding-top:22px;border-top:1.5px solid #fff8ea33;font-size:16px;max-width:none}
+</style>
+<section class="scene" id="bye"><div class="stick full"><canvas id="shop2" aria-hidden="true"></canvas><div class="c"><h2 id="see"></h2></div></div></section>
+<section id="visit"><div class="wrap"><h2 data-en="Come while it's warm">تعال وهي حارة</h2><div class="g">
+  <div><p class="big" data-en="Saturday to Thursday, 10 am to 10 pm">السبت إلى الخميس، من 10 الصبح إلى 10 المساء</p><p data-en="Closed on Friday, according to Google Maps.">الجمعة مغلق، حسب خرائط Google.</p><span class="st" id="st"></span>
+    <p class="ct"><a href="https://maps.app.goo.gl/2dUXgQT8tBKma3Ti7?g_st=ic" target="_blank" rel="noopener" data-en="Open the bakery on the map">افتح موقع المخبز على الخريطة</a></p><p class="ct"><span data-en="Phone and WhatsApp:">هاتف وواتساب:</span> <bdi dir="ltr">+968 0000 0000</bdi></p></div>
+  <div><h3 data-en="Al Khoudh 6">الخوض السادسة</h3><p data-en="Seeb, Muscat">السيب، مسقط</p></div>
+  <div><h3 data-en="Al Maabilah 6">المعبيلة السادسة</h3><p data-en="Near the Central Kitchen, Seeb">قريب المطبخ المركزي، السيب</p></div>
+</div><footer data-en="A design concept by Amigo for Burrah Bakery. Not the bakery's official website. All images are 3D renders made for this concept.">نموذج تصميم من Amigo مقترح لمخبز بُرَّة، مو الموقع الرسمي للمخبز. كل الصور رسم ثلاثي الأبعاد مصنوع لهذا النموذج.</footer></div></section>
+</main>
+
+<style>@media(max-width:1100px){.card .ft{flex-direction:column;align-items:stretch;gap:10px}}@media(max-width:820px){.trk button strong{font-size:19px}}/* ارتفاعات مختصرة على الجوال */@media(max-width:820px){#top{height:330vh}#zad{height:215vh}#bye{height:175vh}}</style>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let en=false;const L=(a,e)=>en?e:a,clamp=(x,a=0,b=1)=>x<a?a:x>b?b:x,ss=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
+const pad=n=>String(n).padStart(2,'0');
+
+/* ---------- المنتجات ---------- */
+const B=[
+ {k:'classic',ar:'كلاسيك',en:'Classic',d:['ساوردو طبيعي بتخمير طويل','Natural sourdough, slowly proofed'],s:['قشرة مقرمشة، لب مفتوح، ونكهة خميرة طبيعية.','Crisp crust, open crumb, natural leaven.'],w:870,p:2.7,al:['قمح','Wheat'],bg:'#ecd5a8',fg:'#2b170d',it:['wheat']},
+ {k:'omega',ar:'دفعة أوميغا',en:'Omega Seed',d:['مغطاة بالبذور من كل جهة','Covered in seeds all over'],s:['كل قضمة فيها قرمشة بذور، من القشرة للّب.','Seeds in every bite, crust to crumb.'],w:870,p:3.2,al:['قمح، بذور','Wheat, seeds'],bg:'#3b4323',fg:'#fff3da',it:['pump','sun']},
+ {k:'forty',ar:'الأربعين',en:'The 40',d:['حلبة، ثوم، حبة البركة','Fenugreek, garlic, black seed'],s:['حلبة وثوم وحبة البركة في خبزة وحدة.','Fenugreek, garlic and black seed in one loaf.'],w:870,p:3.5,al:['قمح','Wheat'],bg:'#4a2917',fg:'#fff3da',it:['garl','nig']},
+ {k:'lutf',ar:'لُطف',en:'Lutf',d:['زعتر فلسطيني، شيدر، زيت زيتون',"Palestinian za'atar, cheddar, olive oil"],s:['زعتر فلسطيني وشيدر وزيت زيتون.',"Palestinian za'atar, cheddar and olive oil."],w:870,p:3.7,al:['قمح، حليب','Wheat, milk'],bg:'#dda545',fg:'#2b170d',it:['zaat','ched']},
+ {k:'malg',ar:'ملغومة سبيشل',en:'Malghouma Special',d:['شيدر، زيتون سبايسي، هلابينو','Cheddar, spicy olives, jalapeño'],s:['شيدر وزيتون سبايسي وهلابينو. اسمها عليها.','Cheddar, spicy olives and jalapeño. Loaded, as the name says.'],w:920,p:3.7,al:['قمح، حليب','Wheat, milk'],bg:'#a53f18',fg:'#fff3da',it:['olive','jal','ched']},
+ {k:'raghd',ar:'رغد',en:'Raghad',d:['تين مجفف وجوز','Dried fig and walnut'],s:['حلاوة التين المجفف مع قرمشة الجوز.','Sweet dried fig against crunchy walnut.'],w:890,p:3.7,al:['قمح، جوز','Wheat, walnut'],bg:'#5a1a27',fg:'#fff3da',it:['fig','waln']}];
+const X={zad:{k:'zad',ar:'زاد بُرَّة',en:'Zad Burrah box',p:18,img:'a/z_19.webp'},muffin:{k:'muffin',ar:'مافن موز وشوكولاتة',en:'Banana dark chocolate muffin',p:null,img:'a/muffin.webp'}};
+const item=k=>X[k]||B.find(b=>b.k==k),img=k=>X[k]?X[k].img:`a/${k}_c.webp`,cur=()=>L('ر.ع','OMR'),fmt=n=>`<bdi>${n.toFixed(1)}</bdi> <small>${cur()}</small>`;
+const SA=[
+ {k:'kunuz',ar:'كنوز',en:'Kunuz',h:['بارد','Cool'],d:['مكسرات وبذور، زعتر فلسطيني، سماق، زرشك، دبس رمان وزيت زيتون.',"Nuts and seeds, Palestinian za'atar, sumac, barberry, pomegranate molasses, olive oil."],a:['فيه مكسرات وبذور','Contains nuts and seeds'],bg:'#1d3a5c'},
+ {k:'pesto',ar:'بيستو',en:'Pesto',h:['بدون حرارة','No heat'],d:['ريحان طازج، جبنة، ليمون وزيت زيتون.','Fresh basil, cheese, lemon and olive oil.'],a:['فيه حليب، واسأل عن المكسرات','Contains milk, ask about nuts'],bg:'#566a1f'},
+ {k:'zumurrud',ar:'زُمُرُّد',en:'Zumurrud',h:['متوسط','Medium'],d:['كيل، شيدر، كاجو، هلابينو، ثوم، ليمون وزيت زيتون بكر.','Kale, cheddar, cashew, jalapeño, garlic, lemon and virgin olive oil.'],a:['فيه حليب وكاجو حسب الملصق','Contains milk and cashew, per the label'],bg:'#23421a'},
+ {k:'wahaj',ar:'وهج',en:'Wahaj',h:['حار جداً','Extra hot'],d:['فلفل أحمر، هلابينو أحمر، بصل مشوي وطحينة.','Red pepper, red jalapeño, roasted onion and tahini.'],a:['فيه سمسم (طحينة)','Contains sesame (tahini)'],bg:'#7a1c10'}];
+
+/* ---------- الصور تتحمل وتنفك في خيط منفصل عشان ما توقف الحركة ---------- */
+const PH=Math.min(innerWidth,innerHeight)<600,MB=PH?'m_':'';
+const core=post=>{const raw={},q=[];let busy=0;
+ const get=(key,urls)=>raw[key]??=(async()=>{const o=[];for(const u of urls)for(let k=0;k<3;k++)try{const x=await fetch(u);if(!x.ok)throw 0;const v=await x.arrayBuffer(),h=new DataView(v),c=h.getUint32(0,true);let p=4+c*8;for(let k=0;k<c;k++){const l=h.getUint32(8+k*8,true);o[h.getUint32(4+k*8,true)]=new Blob([v.slice(p,p+l)],{type:'image/webp'});p+=l}break}catch{await new Promise(r=>setTimeout(r,900*(k+1)))}if(!o.length)post({key,fail:1});return o})();
+ const pump=()=>{while(busy<3&&q.length){const j=q.shift();busy++;createImageBitmap(j.b).then(m=>post({key:j.key,i:j.i,m,g:j.g},[m]),()=>{}).finally(()=>{busy--;pump()})}};
+ return async e=>{const d=e.data;if(d.drop){for(let i=q.length;i--;)if(q[i].key==d.drop)q.splice(i,1);return}
+  if(d.one){try{const x=await fetch(d.one);if(!x.ok)throw 0;q.unshift({key:d.key,i:-1,b:await x.blob(),g:0});pump()}catch{post({key:d.key,fail:1,u:d.one})}return}
+  const o=await get(d.key,d.urls);if(d.warm)return;const n=o.length,seen=new Set,l=[];for(const s of[8,4,2,1])for(let i=0;i<n;i+=s)for(const j of i+s>=n?[i,n-1]:[i])if(!seen.has(j)&&o[j]){seen.add(j);l.push({key:d.key,i:j,b:o[j],g:d.g})}q.unshift(...l);pump()}};
+let ask,main=null;const recv=e=>{const d=e.data,S=reg[d.key];if(d.fail){if(!main){main=core(m=>recv({data:m}));const h=main;ask=m=>h({data:m})}if(!S.r){S.r=1;d.u?ask({key:d.key,one:d.u}):S.on&&ask(S.m({g:S.g}))}return}if(!S){d.m.close?.();return}if(d.i<0)S.one=d.m;else if(S.on&&d.g==S.g){S.im[d.i]=d.m;S.c++}else{d.m.close();return}dirty=true},reg={};
+try{const w=new Worker(URL.createObjectURL(new Blob(['onmessage=('+core+')((m,t)=>postMessage(m,t))'],{type:'text/javascript'})));w.onmessage=recv;ask=m=>w.postMessage(m)}catch{const h=core(m=>recv({data:m}));ask=m=>h({data:m})}
+const abs=u=>new URL(u,document.baseURI).href;
+const seq=(name,n,parts=1)=>reg[name]={name,n,im:[],c:0,g:0,on:false,m(x){return{key:name,urls:Array.from({length:parts},(_,q)=>abs(`a/${name}${q}.bin`)),...x}},
+ load(){if(!this.on){this.on=true;ask(this.m({g:++this.g}))}return this},warm(){ask(this.m({warm:1}))},free(){if(!this.on)return;this.on=false;ask({drop:name});for(const i in this.im)this.im[i].close();this.im=[];this.c=0},
+ at(i){i=clamp(Math.round(i),0,this.n-1);for(let d=0;d<this.n;d++){if(this.im[i-d])return[this.im[i-d],i-d];if(this.im[i+d])return[this.im[i+d],i+d]}return null}};
+const still1=(key,u)=>{reg[key]={one:null};ask({key,one:abs(u)});return reg[key]};
+let dirty=true;
+const N={l:28,p:18},spin=B.map(b=>seq(MB+b.k,35)),hi=B.map(()=>null),hiS={},sauce=Object.fromEntries(SA.map(s=>[s.k,seq(MB+'s_'+s.k,20)])),zadS=seq(MB+'z',20);
+let port,shopS,empty=null,pos;const shopSeq={},emp={};
+const POS=/*POS*/{"l":[[0.1994,0.2046,0.2066],[0.5,0.2046,0.2066],[0.8006,0.2046,0.2066],[0.1691,0.5948,0.2275],[0.5,0.5948,0.2275],[0.8309,0.5948,0.2275]],"p":[[0.2637,0.2656,0.3354],[0.7363,0.2656,0.3354],[0.2547,0.4355,0.3482],[0.7453,0.4355,0.3482],[0.243,0.6282,0.3648],[0.757,0.6282,0.3648]]}/*POS*/,LB=/*LB*/{"classic":[0.4924,0.4975,0.9181],"omega":[0.4962,0.4877,0.9632],"forty":[0.4934,0.4893,0.9271],"lutf":[0.5003,0.4938,0.9493],"malg":[0.5097,0.4823,0.9639],"raghd":[0.4792,0.4716,0.9583]}/*LB*/;
+const pickShop=()=>{const p=innerWidth/innerHeight<.8?'p':'l';if(p===port)return;if(shopS)shopS.free();port=p;shopS=(shopSeq[p]??=seq('shop_'+p,N[p],2)).load();empty=emp[p]??=still1('e_'+p,`a/shop_${p}_empty.webp`);pos=POS[p]};
+const near=(el,fn,m='120%')=>{const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();fn()}},{rootMargin:m});io.observe(el)};
+
+/* ---------- نصوص تتغير مع اللغة ---------- */
+$$('[data-en]').forEach(e=>e.dataset.ar=e.textContent);
+const slotT=()=>L(['10 إلى 1 الظهر','4 إلى 7 العصر','7 إلى 10 المساء'],['10 am to 1 pm','4 to 7 pm','7 to 10 pm']);
+const muscat=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Muscat',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:new Date(Date.UTC(+p.year,p.month-1,+p.day)),h:(+p.hour%24)+p.minute/60}};
+const dn=(d,o={weekday:'long'})=>new Intl.DateTimeFormat(L('ar-u-nu-latn-ca-gregory','en-GB'),{timeZone:'UTC',...o}).format(d);
+const plus=(d,n)=>new Date(d.getTime()+n*864e5);
+let cart={},sIdx=3,form={};try{const s=JSON.parse(localStorage.getItem('burrah-demo')||'{}');cart=s.cart||{};form=s.form||{}}catch{}
+for(const k in cart)if(!item(k)||!(cart[k]>0))delete cart[k];
+let stock={classic:9,omega:3,forty:6,lutf:0,malg:2,raghd:5};try{Object.assign(stock,JSON.parse(localStorage.getItem('burrah-stock')||'{}'))}catch{}
+const today=()=>{const m=muscat();return m.d.getUTCDay()!=5&&m.h<21.5},nextDay=()=>{const m=muscat();return plus(m.d,plus(m.d,1).getUTCDay()==5?2:1)};
+const short=()=>Object.keys(cart).filter(k=>k=='zad'||(k in stock&&cart[k]>stock[k]));
+const badge=k=>{const n=stock[k];if(!today())return['lo',L('للاستلام ','For ')+dn(nextDay())];return n<1?['no',L('خلصت اليوم','Sold out today')]:n<4?['lo',n==1?L('باقي وحدة','1 left'):n==2?L('باقي ثنتين','2 left'):L('باقي '+n,n+' left')]:['',L('متوفرة اليوم','Available today')]};
+function avail(){$$('#grid .card').forEach((c,i)=>{const k=B[i].k,[cl,t]=badge(k),b=$('.bd',c),o=today()&&stock[k]<1;b.className='bd '+cl;b.textContent=t;c.classList.toggle('out',o);$('button',c).textContent=o?L('احجزها ليوم ثاني','Book for another day'):L('أضف للسلة','Add')});$$('.pan').forEach((c,i)=>{$('button',c).textContent=today()&&stock[B[i].k]<1?L('احجزها ليوم ثاني','Book for another day'):L('أضف للسلة','Add to basket')});
+ $('#sr').innerHTML=B.map(b=>`<div><span>${L(b.ar,b.en)}</span><div class="q"><button type="button" data-st="${b.k}" data-d="-1" aria-label="${L('أقل','Less')}">−</button><span>${stock[b.k]}</span><button type="button" data-st="${b.k}" data-d="1" aria-label="${L('أكثر','More')}">+</button></div></div>`).join('')}
+function days(){const m=muscat(),dv=$('#day').value||form.day,skip=!today()||short().length>0;$('#day').innerHTML=Array.from({length:10},(_,i)=>plus(m.d,i)).filter((d,i)=>d.getUTCDay()!=5&&(i||!skip)).slice(0,7).map(d=>`<option value="${d.toISOString().slice(0,10)}">${dn(d,{weekday:'long',day:'numeric',month:'long'})}</option>`).join('');if([...$('#day').options].some(o=>o.value==dv))$('#day').value=dv;slots()}
+const save=()=>{form={br:$('#br2').checked?1:0,day:$('#day').value,slot:+($('#slots input:checked')||{value:0}).value,nm:$('#nm').value};try{localStorage.setItem('burrah-demo',JSON.stringify({cart,form}))}catch{}};
+
+function drawCart(){
+ const ks=Object.keys(cart),n=ks.reduce((a,k)=>a+cart[k],0),t=ks.reduce((a,k)=>a+cart[k]*(item(k).p||0),0),sh=short().filter(k=>k!='zad');$('#bag b').textContent=n;
+ $('#cart').innerHTML=ks.length?ks.map(k=>{const i=item(k);return`<div class="ln"><img src="${img(k)}" alt=""><div><b>${L(i.ar,i.en)}</b><small>${i.p?fmt(i.p):L('السعر يأكده المخبز','Price confirmed by the bakery')}</small></div><div class="q"><button type="button" data-q="${k}" data-d="-1" aria-label="${L('أقل','Less')}">−</button><span>${cart[k]}</span><button type="button" data-q="${k}" data-d="1" aria-label="${L('أكثر','More')}">+</button></div></div>`}).join('')+`<div class="tot"><span>${L('المجموع','Total')}</span><span class="price">${fmt(t)}</span></div>${cart.muffin?`<p class="nt">${L('المجموع ما يشمل المافن.','Total excludes the muffin.')}</p>`:''}${cart.zad?`<p class="nt">${L('زاد بُرَّة بالحجز المسبق فقط، والمخبز يأكد لك يوم الجاهزية.','Zad is pre-order only. The bakery confirms the ready date.')}</p>`:''}${today()&&sh.length?`<p class="nt" style="color:#8a3a14;font-weight:600">${sh.map(k=>L(item(k).ar,item(k).en)).join(L('، ',', '))}: ${L('ما تكفي كمية اليوم، فالاستلام من ',"not enough today, so pick-up starts ")}${dn(nextDay())}.</p>`:''}`
+ :`<p style="font-size:19px">${L('سلتك فاضية. ابدأ بخبزة وحدة وارجع هنا.','Your basket is empty. Start with one loaf and come back.')}</p><p style="margin-top:16px"><a class="btn" href="#menu">${L('شوف الأخباز','See the breads')}</a></p>`;
+}
+function text(){
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';$$('[data-en]').forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);$('#lang').textContent=innerWidth<821?(en?'ع':'EN'):(en?'العربية':'English');$('#lang').setAttribute('aria-label',en?'العربية':'English');$('#lang').lang=en?'ar':'en';
+ $$('#grid .card').forEach((c,i)=>{const b=B[i];$('img',c).alt=L('خبزة ','')+L(b.ar,b.en);$('h3',c).textContent=L(b.ar,b.en);$('.ds',c).textContent=L(...b.d);$('.al',c).textContent=L(`${b.w} غرام. فيها ${b.al[0]}`,`${b.w} g. Contains ${b.al[1].toLowerCase()}`);$('.price',c).innerHTML=fmt(b.p);});
+ $$('.pan').forEach((c,i)=>{const b=B[i];$('h3',c).textContent=L(b.ar,b.en);$('p',c).textContent=L(...b.s);$('.price',c).innerHTML=fmt(b.p)});
+ $$('#trk button').forEach((b,i)=>$('span',b).innerHTML=`<strong>${L(SA[i].ar,SA[i].en)}</strong>${L(...SA[i].h)}`);jarText();
+ const m=muscat(),wd=m.d.getUTCDay(),op=wd!=5&&m.h>=10&&m.h<22;$('#st').textContent=op?L('مفتوح الحين','Open now'):L('مغلق الحين','Closed now');
+ let nx=1;if(plus(m.d,1).getUTCDay()==5)nx=2;$('#see').textContent=nx==1?L('نشوفك بكرة','See you tomorrow'):L('نشوفك ','See you ')+dn(plus(m.d,nx));
+ avail();days();drawCart();$('#out').hidden=true;measure();
+}
+function slots(){const m=muscat(),td=$('#day').value==m.d.toISOString().slice(0,10),off=i=>td&&m.h>=[12.5,18.5,21.5][i];let sv=+($('#slots input:checked')||{value:form.slot||0}).value;if(off(sv))sv=[0,1,2].find(i=>!off(i))??2;
+ $('#slots').innerHTML=slotT().map((s,i)=>`<label><input type="radio" name="sl" id="sl${i}" value="${i}" ${i==sv?'checked':''} ${off(i)?'disabled':''}><span>${s}</span></label>`).join('')}
+function jarText(){const s=SA[sIdx];$('#jarI').src=`a/j_${s.k}.webp`;$('#jarI').alt=L('برطمان صوص '+s.ar,s.en+' sauce jar');$('#jarN').textContent=L(s.ar,s.en);$('#jarD').textContent=L(...s.d);$('#jarA').textContent=L(...s.a);$('#sauces').style.background=s.bg;$$('#trk button').forEach((b,i)=>{b.setAttribute('aria-checked',i==sIdx);b.tabIndex=i==sIdx?0:-1})}
+
+/* ---------- بناء العناصر ---------- */
+$('#grid').innerHTML=B.map(b=>`<article class="card"><span class="bd"></span><img src="a/${b.k}_c.webp" width="640" height="540" alt=""><h3></h3><p class="ds"></p><p class="al"></p><div class="ft"><span class="price"></span><button class="btn" data-add="${b.k}"></button></div></article>`).join('');
+$('#pans').innerHTML=B.map(b=>`<div class="pan" style="background:${b.bg};color:${b.fg}"><div><h3></h3><p></p><div class="m"><span class="price" style="font-size:38px"></span><button class="btn" data-add="${b.k}" style="background:${b.fg};color:${b.bg}"></button></div></div></div>`).join('');
+$('#trk').innerHTML=SA.map(()=>`<button type="button" role="radio"><span></span></button>`).join('');
+$('#fly').innerHTML=B.map(b=>`<img src="a/${b.k}_c.webp" alt="">`).join('');
+if(form.br)$('#br2').checked=true;if(form.nm)$('#nm').value=form.nm;
+/* مكونات طايرة: [x, y, الحجم, الدوران, السرعة] كنسبة من مربع الخبزة */
+const SP=[[6,20,17,-20,1.2],[84,14,15,30,1.5],[90,60,20,12,1],[2,64,21,-34,.9],[30,4,12,60,1.7],[64,84,17,-15,.8],[62,3,11,-50,1.4],[22,86,13,40,1.1],[95,38,9,80,1.9],[-3,42,10,-70,1.8]];
+const SZ={wheat:.62,zaat:.8,pump:.55,sun:.5,nig:.4,garl:.8,olive:.85,jal:.9,ched:.85,fig:1.15,waln:.95},ing=[];
+B.forEach((b,i)=>SP.slice(0,PH?6:10).forEach((s,j)=>{const m=new Image(),n=b.it[j%b.it.length];m.alt='';m.dataset.s=`a/i_${n}.webp`;m.style.cssText=`left:${s[0]}%;top:${s[1]}%;width:${(s[2]*SZ[n]).toFixed(1)}%;z-index:${j%3?0:2}`;$('#jbox').append(m);ing.push({m,i,s,j})}));
+$('#loaf').style.zIndex=1;$('#jbox').insertAdjacentHTML('beforeend','<s></s><s></s><s></s>'+Array.from({length:PH?6:12},(_,i)=>`<u style="left:${(i*61.8)%100}%;top:${25+(i*38.2)%65}%;animation-delay:-${(i*1.7)%9}s"></u>`).join(''));if(PH){$('#pour').width=720;$('#pour').height=855;$('#zadC').width=640;$('#zadC').height=674}
+
+/* ---------- الرسم والحركة ---------- */
+const shop=$('#shop'),shop2=$('#shop2'),cards=$$('#grid .card img'),pans=$$('.pan');
+let H={},vw,vh;
+let lastW=0,stg,cardR=[];
+function measure(){vw=document.documentElement.clientWidth;stg=$('#top .stick').getBoundingClientRect();vh=stg.height;pickShop();const Y=scrollY,r=(e)=>{const b=e.getBoundingClientRect();return{t:b.top+Y,h:b.height}};H={top:r($('#top')),ins:r($('#inside')),pan:pans.map(r),zad:r($('#zad')),bye:r($('#bye')),grid:r($('#grid')),menu:r($('#menu')),pour:r($('#pour'))};cardR=cards.map(c=>{const b=c.getBoundingClientRect();return{x:b.left,y:b.top+Y,w:b.width,h:b.height}});$('#fly').style.height=Math.round(H.grid.t+H.grid.h)+'px';
+ const D=Math.min(devicePixelRatio||1,PH?1.75:2);[shop,shop2].forEach(c=>{const k=Math.min(D,2000/stg.width),w=Math.round(stg.width*k),h=Math.round(stg.height*k);if(c.width!=w||c.height!=h){c.width=w;c.height=h}});const q=$('#loaf'),lw=Math.min(PH?900:1440,Math.round(q.clientWidth*D));if(q.width!=lw){q.width=lw;q.height=Math.round(lw*540/640)}dirty=true}
+const gx=new Map,ctx=c=>{let g=gx.get(c);if(!g)gx.set(c,g=c.getContext('2d',{alpha:false}));return g};
+function cover(c,S,f,extra){const w=c.width,h=c.height,g=ctx(c),i0=Math.floor(f),a=S.at(i0);if(!a)return;const u=f-i0,n=S.n-1;
+ const put=(m,z,al)=>{const s=Math.max(w/m.width,h/m.height)*z,W=m.width*s,Q=m.height*s;g.globalAlpha=al;g.drawImage(m,(w-W)/2,(h-Q)/2,W,Q)};
+ /* تكبير الإطار الحالي بنفس نسبة تقدم الكاميرا عشان الحركة تكون ناعمة بين الإطارات */
+ const cam=i=>{const t=i/n;return mix(port=='p'?-13.2:-10.6,port=='p'?-1.15:.75,ss(.1,1,t))},pl=4.2*ss(.35,.7,(i0+.5)/n),q=i0<n?Math.min(1.16,(pl-cam(i0))/(pl-cam(i0+1))):1,z=Math.pow(q,u);
+ if(!(extra>=1&&empty.one))put(a[0],z,1);const b=S.im[i0+1];if(b&&u>.02)put(b,z/q,ss(.12,.8,u));if(extra>0&&empty.one)put(empty.one,1,extra);c.style.visibility='visible'}
+/* لما يوقف السكرول تستقر الحركة على أقرب إطار كامل */
+const SF={},glide=(k,v,rest)=>{const c=SF[k],g=rest?Math.round(v):v;let n=c==null||Math.abs(c-v)>1.3?v:c+(g-c)*(rest?.22:.75);if(Math.abs(n-g)<.012)n=g;else dirty=true;return SF[k]=n};
+let sTop=0,first=true,ambOn=false;
+loaf=$('#loaf').getContext('2d'),zg=$('#zadC').getContext('2d'),pg=$('#pour').getContext('2d'),flies=$$('#fly img'),zl=$$('#zl li'),heroT=$('#heroT'),shelfT=$('#shelfT'),jst=$('.jst'),set=(e,k,v)=>{const c=e._s??={};if(c[k]!==v){c[k]=v;e.style[k]=v}};
+let lastT=0;const touch=matchMedia('(pointer:coarse)').matches;
+function frame(now=0){
+ requestAnimationFrame(frame);const y=scrollY,d=y-sTop,dt=Math.min(100,now-lastT);lastT=now;if(Math.abs(d)<.4&&!dirty&&!playing)return;sTop=first||still||touch||Math.abs(d)>vh*2?y:sTop+d*(1-Math.exp(-dt/38));first=false;if(Math.abs(y-sTop)<.4)sTop=y;dirty=false;const s=sTop;
+ /* 1. الباب ينفتح */
+ const t=H.top,p=clamp((s-t.t)/(t.h-vh)),sc=still?0:clamp(p/.86),fl0=t.t+t.h-vh,fl1=H.menu.t-40;let F=still?1:clamp((s-fl0)/(fl1-fl0));
+ if(s<t.t+t.h){cover(shop,shopS,glide('t'+port,sc*(shopS.n-1),s==y),F>0?clamp(F/.05):0);const o=+(1-ss(.02,.16,p)).toFixed(3);set(heroT,'opacity',o);set(heroT,'transform',`translateY(${((1-o)*60).toFixed(1)}px)`);set(heroT,'visibility',o>0?'visible':'hidden');set(shelfT,'opacity',+(ss(.84,.9,p)*(1-ss(.02,.14,F))).toFixed(3))}
+ if(shopS){const nr=s<t.t+t.h+vh*2||s>H.bye.t-vh*3;nr?shopS.load():shopS.free()}
+ /* 2. الخبز يطير من الرف للكروت: نفس المكان بالضبط في البداية والنهاية */
+ const iw=port=='p'?540:1200,ih=port=='p'?1080:750,cs=Math.max(vw/iw,vh/ih),ox=(vw-iw*cs)/2,oy=t.t+t.h-vh+(vh-ih*cs)/2;
+ flies.forEach((m,i)=>{const on=F>0&&F<1&&pos[i];set(m,'visibility',on?'visible':'hidden');set(cards[i],'visibility',F>=1||still||!pos[i]?'visible':'hidden');if(!on)return;
+  const b=B[i].k,q=pos[i],lb=LB[b],k=cs*iw*q[2]/(lb[2]*640),x0=ox+q[0]*iw*cs-lb[0]*640*k,y0=oy+q[1]*ih*cs-lb[1]*540*k,c=cardR[i],k1=c.w/640,e=ss(.04+.05*i,.70+.05*i,F),up=Math.sin(Math.PI*e)*vh*-.16,z=mix(k,k1,e)*(1+.22*Math.sin(Math.PI*e)),r=Math.sin(Math.PI*e)*(i%2?16:-16);
+  m.style.opacity=clamp(F/.05);m.style.transform=`translate3d(${mix(x0,c.x,e)}px,${mix(y0,c.y+(c.h-540*k1)/2,e)+up}px,0) scale(${z}) rotate(${r}deg)`});
+ /* 3. كل خبزة تلف وتوريك لبها */
+ const J=H.ins;if(s>J.t-vh*1.2&&s<J.t+J.h+vh){const mid=s+vh/2;let i=H.pan.findIndex(q=>mid<q.t+q.h);if(i<0)i=5;const P=H.pan[i],c=(mid-P.t)/P.h-.5,f0=ss(.5,.13,Math.abs(c))*34,f=glide('s'+i,f0,s==y),u=ss(.3,.7,f%1);
+  spin.forEach((q,j)=>Math.abs(j-i)<2?q.load():q.free());spin[i+2]&&spin[i+2].warm&&!spin[i+2].w&&(spin[i+2].w=1,spin[i+2].warm());for(const j of[i,i+1])if(B[j]&&!hi[j])hi[j]=still1('h_'+j,`a/${B[j].k}_h${PH?'m':''}.webp`)
+  const A=spin[i].at(Math.floor(f)),HI=f>33.6&&hi[i]&&hi[i].one||null,lk=loaf.canvas.width/640;loaf.setTransform(lk,0,0,lk,0,0);loaf.clearRect(0,0,640,540);
+  if(A||HI){const z=.93+.07*ss(.5,.3,Math.abs(c));loaf.save();loaf.translate(320,270);loaf.scale(z,z);loaf.translate(-320,-270);loaf.drawImage(HI||A[0],0,0,640,540);const n=spin[i].im[Math.floor(f)+1];if(!HI&&n&&u>.02){loaf.globalAlpha=u;loaf.drawImage(n,0,0,640,540)}const near=.5-Math.abs(c),o=i+(c>0?1:-1);if(near<.035&&spin[o]&&spin[o].im[0]){loaf.globalAlpha=.5*(1-near/.035);loaf.drawImage(spin[o].im[0],0,0,640,540)}loaf.restore()}
+  ambOn||(ambOn=true,jst.classList.add('on'))}else if(ambOn){ambOn=false;jst.classList.remove('on')}
+ if(ambOn){const mid=s+vh/2;
+  ing.forEach(g=>{const Q=H.pan[g.i],cc=(mid-Q.t)/Q.h-.5,v=cc>-.72&&cc<.72;set(g.m,'visibility',v?'visible':'hidden');if(!v)return;if(g.m.dataset.s){g.m.src=g.m.dataset.s;delete g.m.dataset.s}const sp=g.s[4],inn=1-ss(-.62,-.24+.02*g.j,cc),out=ss(.22,.66,cc);g.m.style.transform=`translate3d(${((g.s[0]-45)*out*.012*vw*.4).toFixed(1)}px,${-inn*vh*1.05*sp+out*vh*.75*sp-cc*50*sp}px,0) rotate(${g.s[3]+inn*200*(g.j%2?1:-1)+out*140+cc*40}deg)`})}
+ /* 4. الصندوق يترتب */
+ const Z=H.zad;if(s>Z.t-vh&&s<Z.t+Z.h){const q=still?1:clamp((s-Z.t+vh*.15)/(Z.h-vh)/.92),f=q*19,a=zadS.at(f);if(a&&a[0]!==zg.last){const c=zg.canvas;zg.last=a[0];zg.clearRect(0,0,c.width,c.height);zg.drawImage(a[0],0,0,c.width,c.height)};const zn=Math.floor((q-.30)/.13);if(zn!==zl.n){zl.n=zn;zl.forEach((l,i)=>l.classList.toggle('on',i<=zn))}}
+ if(s>Z.t-vh*3&&s<Z.t+Z.h+vh*2)zadS.load();else if(zadS.on){zadS.free();zg.last=null}
+ /* 5. الباب يسكر */
+ const Y=H.bye;if(s>Y.t-vh&&s<Y.t+Y.h)cover(shop2,shopS,still?0:glide('b'+port,(1-clamp((s-Y.t+vh*.3)/(Y.h-vh*.75)))*(shopS.n-1)*.52,s==y),0);
+ if(playing)pourTick();
+}
+/* الصوص */
+let playing=false,t0=0,poured=false;
+function pourTick(){const k=SA[sIdx].k,S=sauce[k],u=still?1:clamp((performance.now()-t0)/2200),f=u*19,a=S.at(Math.floor(f)),h=hiS[k]&&hiS[k].one,c=pg.canvas,W=c.width,Q=c.height;if(a){pg.clearRect(0,0,W,Q);pg.drawImage(u>=1&&h?h:a[0],0,0,W,Q);const n=S.im[Math.floor(f)+1];if(n&&f%1>.02){pg.globalAlpha=f%1;pg.drawImage(n,0,0,W,Q);pg.globalAlpha=1}}if(u>=1&&S.c>=20&&h)playing=false}
+function pick(i,go=true){sIdx=(i+4)%4;jarText();const k=SA[sIdx].k,S=sauce[k].load();for(const o in sauce)if(o!=k)sauce[o].free();hiS[k]??=still1('hs_'+k,`a/s_${k}_h${PH?'m':''}.webp`);if(!go)return;playing=false;const st=()=>{if(SA[sIdx].k!=k)return;if(S.c>9||still){t0=performance.now();playing=true}else setTimeout(st,40)};st()}
+$('#trk').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick([...$('#trk').children].indexOf(b))});
+$('#trk').addEventListener('keydown',e=>{const f=(en?1:-1)*({ArrowRight:1,ArrowLeft:-1}[e.key]||0)+({ArrowDown:1,ArrowUp:-1}[e.key]||0);if(f){e.preventDefault();pick(sIdx+f);$('#trk').children[sIdx].focus()}});
+
+/* السلة والطلب */
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]'),q=e.target.closest('[data-q]');
+ if(a){const k=a.dataset.add;cart[k]=(cart[k]||0)+1;drawCart();days();save();$('#out').hidden=true;const bg=$('#bag');bg.classList.remove('pop');void bg.offsetWidth;bg.classList.add('pop');
+  if(!still){const r=a.getBoundingClientRect(),t=bg.getBoundingClientRect(),m=new Image();m.src=img(k);m.alt='';m.style.cssText=`position:fixed;z-index:40;width:120px;left:${r.left+r.width/2-60}px;top:${r.top-60}px;pointer-events:none`;document.body.append(m);m.animate([{transform:'none',opacity:1},{transform:`translate(${(t.left-r.left)/2}px,${(t.top-r.top)/2-120}px) scale(.9) rotate(120deg)`,opacity:1,offset:.5},{transform:`translate(${t.left+t.width/2-r.left-r.width/2}px,${t.top+t.height/2-r.top}px) scale(.12) rotate(300deg)`,opacity:.6}],{duration:750,easing:'cubic-bezier(.4,0,.5,1)'}).onfinish=()=>m.remove()}}
+ if(q){const k=q.dataset.q;cart[k]=(cart[k]||0)+ +q.dataset.d;if(cart[k]<1)delete cart[k];drawCart();days();save();$('#out').hidden=true}
+ const t=e.target.closest('[data-st]');if(t){const k=t.dataset.st;stock[k]=clamp(stock[k]+ +t.dataset.d,0,40);try{localStorage.setItem('burrah-stock',JSON.stringify(stock))}catch{}avail();drawCart();days();$(`#sr [data-st=${k}][data-d="${t.dataset.d}"]`).focus()}});
+$('#f').addEventListener('input',e=>{if(e.target.id=='day')slots();save();$('#out').hidden=true});
+$('#f').addEventListener('submit',e=>{e.preventDefault();const ks=Object.keys(cart),er=$('#err');er.textContent=!ks.length?L('أضف خبزة وحدة على الأقل للسلة.','Add at least one item to the basket.'):!$('#nm').value.trim()?L('اكتب اسمك عشان يعرفون الطلب لمن.','Add your name so they know whose order it is.'):'';if(er.textContent)return;
+ const t=ks.reduce((a,k)=>a+cart[k]*(item(k).p||0),0);$('#msg').textContent=[L('السلام عليكم، أبي أطلب:','Hello, I would like to order:'),...ks.map(k=>`${cart[k]} × ${L(item(k).ar,item(k).en)}`),'',L('الفرع: ','Branch: ')+($('#br2').checked?L('المعبيلة السادسة','Al Maabilah 6'):L('الخوض السادسة','Al Khoudh 6')),L('الاستلام: ','Pick-up: ')+$('#day').selectedOptions[0].textContent+L('، ',', ')+slotT()[+$('#slots input:checked').value],L('المجموع: ','Total: ')+t.toFixed(1)+' '+cur()+(cart.muffin?L(' بدون المافن',' excluding the muffin'):''),L('الاسم: ','Name: ')+$('#nm').value.trim()].join('\n');$('#out').hidden=false});
+$('#cp').addEventListener('click',async()=>{const b=$('#cp');try{await navigator.clipboard.writeText($('#msg').textContent);b.textContent=L('انتسخت','Copied')}catch{getSelection().selectAllChildren($('#msg'));b.textContent=L('حددتها لك، انسخها','Selected, copy it now')}setTimeout(()=>b.textContent=en?b.dataset.en:b.dataset.ar,1800)});
+$('#lang').addEventListener('click',()=>{en=!en;text()});
+
+if(still)$$('.scene').forEach(e=>e.style.height='auto');
+text();jarText();
+near($('#grid'),()=>{spin[0].load();spin[1].warm()});near($('#sauces'),()=>pick(sIdx,false),'250%');near($('#sauces'),()=>zadS.warm(),'50%');
+new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)&&!poured){poured=true;pick(sIdx)}},{threshold:.45}).observe($('#pour'));
+addEventListener('resize',()=>{if(innerWidth!=lastW||!touch){lastW=innerWidth;measure()}});const roB=new ResizeObserver(measure);roB.observe(document.body);document.fonts?.ready.then(measure);
+frame();
+}
+</script>
+</body>
+</html>
